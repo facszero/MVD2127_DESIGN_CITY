@@ -1,0 +1,102 @@
+{
+  "referencia": "MODELO_CENTRO v1.0.0",
+  "pruebaObligatoria": "PENDIENTE",
+  "orig": {
+    "epsg": 32721,
+    "este_m": 573203.4459015274,
+    "norte_m": 6137040.063471816,
+    "longitud": -56.1987051609945,
+    "latitud": -34.90643377498443,
+    "cota_modelo_m": 21.135345458984375,
+    "datum_vertical": "MDT IDE, cota de referencia local, sin certificación altimétrica",
+    "ejes": "+X este, +Y arriba, -Z norte",
+    "fuente": "IM ejes gid 6606405, extremo en Plaza Independencia. MDT IDE muestreado sobre ese punto."
+  },
+  "mallas": {
+    "0": {
+      "mallas": 83,
+      "vertices": 1082615,
+      "indices": 1594536,
+      "triangulos": 531512
+    },
+    "1": {
+      "mallas": 63,
+      "vertices": 359800,
+      "indices": 508881,
+      "triangulos": 169627
+    }
+  },
+  "prismas": 2219,
+  "relieve": {
+    "pc": 55744,
+    "movil": 13936
+  },
+  "puntos": [
+    {
+      "nombre": "Piedras",
+      "gid": 7120212,
+      "x": -240.50405,
+      "z": -435.77285,
+      "pc_m": -18.48533,
+      "movil_m": -18.42366,
+      "diferencia_cm": 6.16704,
+      "enGrilla": false,
+      "enLimites": false
+    },
+    {
+      "nombre": "Cerrito",
+      "gid": 183835234,
+      "x": -201.70223,
+      "z": -344.19896,
+      "pc_m": -16.88332,
+      "movil_m": -16.66847,
+      "diferencia_cm": 21.48524,
+      "enGrilla": true,
+      "enLimites": false
+    },
+    {
+      "nombre": "25 de Mayo",
+      "gid": 7120204,
+      "x": -167.84719,
+      "z": -265.94674,
+      "pc_m": -12.48033,
+      "movil_m": -12.43018,
+      "diferencia_cm": 5.01447,
+      "enGrilla": true,
+      "enLimites": true
+    },
+    {
+      "nombre": "Rincón",
+      "gid": 289496,
+      "x": -122.16962,
+      "z": -159.23645,
+      "pc_m": -7.16088,
+      "movil_m": -7.14518,
+      "diferencia_cm": 1.5699,
+      "enGrilla": true,
+      "enLimites": true
+    },
+    {
+      "nombre": "Sarandí",
+      "gid": 289712,
+      "x": -199.78996,
+      "z": 7.80365,
+      "pc_m": -0.28041,
+      "movil_m": -0.14687,
+      "diferencia_cm": 13.35452,
+      "enGrilla": true,
+      "enLimites": true
+    },
+    {
+      "nombre": "Buenos Aires",
+      "gid": 289878,
+      "x": -180.35138,
+      "z": 76.32298,
+      "pc_m": -0.99314,
+      "movil_m": -1.00455,
+      "diferencia_cm": 1.14107,
+      "enGrilla": true,
+      "enLimites": true
+    }
+  ]
+}
