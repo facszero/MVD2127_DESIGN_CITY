@@ -1,0 +1,37 @@
+{
+  "ABRIR_CENTRO.html": [
+    "partes/0-0.bin",
+    "partes/0-1.bin",
+    "partes/0-2.bin",
+    "partes/0-3.bin",
+    "partes/0-4.bin",
+    "partes/0-5.bin",
+    "partes/0-6.bin",
+    "partes/0-7.bin",
+    "partes/0-8.bin"
+  ],
+  "base_urbana/Montevideo_2127_Centro.blend": [
+    "partes/8-0.bin",
+    "partes/8-1.bin",
+    "partes/8-2.bin"
+  ],
+  "base_urbana/centro_zonaA.glb": [
+    "partes/21-0.bin",
+    "partes/21-1.bin",
+    "partes/21-2.bin"
+  ],
+  "dist/index.html": [
+    "partes/104-0.bin",
+    "partes/104-1.bin",
+    "partes/104-2.bin"
+  ],
+  "integracion/Centro_estatico.glb": [
+    "partes/176-0.bin",
+    "partes/176-1.bin",
+    "partes/176-2.bin",
+    "partes/176-3.bin",
+    "partes/176-4.bin",
+    "partes/176-5.bin",
+    "partes/176-6.bin"
+  ]
+}

@@ -1,0 +1,29 @@
+name: Ensamblar MODELO CENTRO 1.0
+on:
+  push:
+    branches: [carga-centro-v1.0]
+permissions:
+  contents: write
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+      - name: Verificar y congelar la entrega original
+        run: |
+          set -eu
+          python3 ensamblar.py
+          python3 MODELO_CENTRO/herramientas/verificar.py
+          node MODELO_CENTRO/integracion/verificar.mjs
+          git read-tree --empty
+          git add -- .gitattributes README.md MODELO_CENTRO
+          tree=$(git write-tree)
+          test "$tree" = "0c1eb4125d239ef2151ea97f98092668cffcc1f1"
+          test "$(git rev-parse HEAD^)" = "b316a21206de66a715dc9d7c7203f8884b0affbc"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          version=$(git commit-tree "$tree" -p "b316a21206de66a715dc9d7c7203f8884b0affbc" -m "Congelar MODELO CENTRO 1.0 con los 187 archivos originales verificados")
+          git push --atomic origin "$version:refs/heads/modelo-centro-v1.0" "$version:refs/tags/v1.0.0"

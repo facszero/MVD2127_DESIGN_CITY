@@ -1,0 +1,116 @@
+[
+ {
+  "id": "ctr_fondo_montevideo_0_bahia_y_costa_LOD0",
+  "nombre": "Bahía y costa",
+  "referencia_osm": "coastline",
+  "distancia_horizontal_m": 2758.3,
+  "rumbo_desde_norte_grados": 309.31,
+  "referencia_xyz": [
+   -2134.240461445402,
+   0,
+   -1747.3458881198412
+  ],
+  "triangulos": 2102,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa."
+ },
+ {
+  "id": "ctr_fondo_montevideo_0_cerro_y_fortaleza_LOD0",
+  "nombre": "Cerro y Fortaleza",
+  "referencia_osm": "500260369, 203747760, 1922246205",
+  "distancia_horizontal_m": 5972.78,
+  "rumbo_desde_norte_grados": 290.16,
+  "referencia_xyz": [
+   -5606.774375067208,
+   0,
+   -2058.691641419194
+  ],
+  "triangulos": 1664,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa.",
+  "archivo_individual": "iconos/cerro_y_fortaleza.glb",
+  "traslacion_icono": [
+   -5606.774375067208,
+   -21.0,
+   -2058.691641419194
+  ]
+ },
+ {
+  "id": "ctr_fondo_montevideo_0_puerto_y_gruas_LOD0",
+  "nombre": "Puerto y grúas",
+  "referencia_osm": "pier, crane, breakwater",
+  "distancia_horizontal_m": 1207.89,
+  "rumbo_desde_norte_grados": 289.88,
+  "referencia_xyz": [
+   -1135.8819933862,
+   0,
+   -410.82003006303466
+  ],
+  "triangulos": 1778,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa."
+ },
+ {
+  "id": "ctr_fondo_montevideo_0_torre_de_antel_LOD0",
+  "nombre": "Torre de Antel",
+  "referencia_osm": "240522431",
+  "distancia_horizontal_m": 1641.83,
+  "rumbo_desde_norte_grados": 12.84,
+  "referencia_xyz": [
+   364.9391642701208,
+   0,
+   -1600.7626392959642
+  ],
+  "triangulos": 734,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa.",
+  "archivo_individual": "iconos/torre_de_antel.glb",
+  "traslacion_icono": [
+   364.9391642701208,
+   -22.835345458984374,
+   -1600.7626392959642
+  ]
+ },
+ {
+  "id": "ctr_fondo_montevideo_0_palacio_legislativo_LOD0",
+  "nombre": "Palacio Legislativo",
+  "referencia_osm": "20800840, 81683741",
+  "distancia_horizontal_m": 1990.04,
+  "rumbo_desde_norte_grados": 32.44,
+  "referencia_xyz": [
+   1067.470903140547,
+   0,
+   -1679.510596514102
+  ],
+  "triangulos": 2682,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa.",
+  "archivo_individual": "iconos/palacio_legislativo.glb",
+  "traslacion_icono": [
+   1067.470903140547,
+   -18.6,
+   -1679.510596514102
+  ]
+ },
+ {
+  "id": "ctr_fondo_montevideo_0_siluetas_exteriores_LOD0",
+  "nombre": "Siluetas exteriores",
+  "referencia_osm": "contexto_OSM.json",
+  "distancia_horizontal_m": 1451.52,
+  "rumbo_desde_norte_grados": 13.54,
+  "referencia_xyz": [
+   339.9209265976548,
+   0,
+   -1411.1533451971093
+  ],
+  "triangulos": 10361,
+  "fuente": "OpenStreetMap · 27/12/2026",
+  "licencia": "ODbL 1.0",
+  "confianza": "Ubicación cartográfica y silueta interpretada. En áreas extensas la referencia es orientativa."
+ }
+]

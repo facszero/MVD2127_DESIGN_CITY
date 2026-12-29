@@ -1,0 +1,228 @@
+<!doctype html><html lang="es-UY"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Montevideo 2127 · Modelo Centro</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f35;background:#f5f5f0;font:15px/1.55 system-ui,-apple-system,sans-serif}button,select,input{font:inherit;color:inherit;accent-color:#e69944;cursor:pointer}button,select{border:1px solid #c4cecb;background:#fff;border-radius:6px;padding:8px 12px;font-size:13px;font-weight:600}button:hover,button.active{background:#14665f;color:#fff}header{display:flex;align-items:center;gap:18px;background:#102c33;color:white;padding:14px 3.5%;justify-content:space-between}header b{letter-spacing:-1px;font-size:22px}header em{font-style:normal;color:#f1b46a}header a{color:#d8e8e6;text-decoration:none;font-size:13px;margin-left:20px}header small,.tag{font:600 11px/1.5 monospace;text-transform:uppercase;letter-spacing:.13em}header small{color:#acd6ce;margin-left:22px}.tag{color:#17736c}main{width:min(93%,1390px);margin:auto}#stage{position:relative;height:clamp(485px,75svh,920px);background:#b3c6cd;overflow:hidden}#stage canvas{width:100%;height:100%;display:block;touch-action:none}.panel{position:absolute;background:#102c33f5;color:white;border-radius:10px;box-shadow:0 3px 16px #16292426}.tools{top:18px;left:3.5%;display:flex;flex-wrap:wrap;gap:4px;padding:5px;max-width:76%}.panel button,.panel select{background:transparent;border:0;color:#edf6f3}.panel button:hover,.panel button.active{background:#366068}.panel select option{background:#173b43}#full{position:absolute;right:3.5%;top:18px;color:white;background:#102c33e8;border:0;font-size:13px}#player{left:3.5%;right:3.5%;bottom:18px;display:flex;align-items:center;gap:14px;padding:12px 16px;flex-wrap:wrap}#player #play{background:#f6bd73;color:#1d3234;min-width:102px}#player #track{min-width:135px;flex:1}#player output{font:13px monospace}#status{position:absolute;bottom:92px;left:3.5%;background:#102c33d9;color:white;padding:5px 10px;border-radius:5px;font-size:13px;pointer-events:none}#load{position:absolute;top:44%;padding:20px;left:10%;right:10%;background:#142e37ed;color:white;text-align:center;border-radius:8px}.bar{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px;margin:12px 0}.bar label{display:flex;align-items:center;gap:5px;font-size:14px}.bar input[type=checkbox]{accent-color:#176c64}.bar>span{margin-left:auto;font-size:13px}section{padding:30px 0;border-bottom:1px solid #ccd3cf}h2{font-size:clamp(25px,3vw,40px);letter-spacing:-.035em;margin:3px 0 14px;line-height:1.15}h3{margin:0 0 7px;font-size:18px}p{margin:6px 0 12px;max-width:950px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.grid div{padding:14px 0;border-top:3px solid #226d64}.grid strong{font-size:26px;display:block;font-weight:580}.note,footer{font-size:13px;color:#486068}.track{overflow:auto}table{border-collapse:collapse;width:100%;background:white;font-size:14px}th,td{padding:10px 13px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;border-bottom:1px solid #dce1df}th{background:#183841;color:#e5eeeb;font-size:12px}td:first-child,th:first-child{text-align:left}tr:hover,tr.flag{background:#ffefd8}#ortho{display:block;width:100%;height:clamp(320px,57vh,630px);touch-action:none;cursor:grab;background:#172f35}#ortho:active{cursor:grabbing}#profile{width:100%;height:245px;background:white}#overlay{background:#132e35;color:#fff;padding:8px 13px;font-size:13px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:30px}.pair>*{min-width:0}a{color:#146760}footer{padding:25px 0 40px}#a3:fullscreen{background:#eef2ef;overflow:auto}#a3:fullscreen #stage{height:calc(100svh - 67px)}.switches{padding:0 3.5%;margin:0;min-height:55px;background:white}#mode{font-size:12px;font-weight:600}
+@media(max-width:780px){.grid,.pair{grid-template-columns:1fr;gap:12px}header small{display:none}header{gap:0}header b{font-size:18px}header a{margin-left:10px;font-size:12px}.tools{max-width:75%;top:10px;gap:0}.tools button,.tools select,#full{padding:7px;font-size:12px}#full{top:10px}#player{gap:5px;padding:9px;bottom:9px}#player select{font-size:12px;padding:6px}#player #play{min-width:80px;padding:7px}#player #track{min-width:70px}#status{bottom:107px;font-size:11px}#stage{height:70svh;min-height:470px}.switches{padding:8px 3%;gap:7px}.bar span{margin-left:0}.bar label{font-size:13px}#a3:fullscreen #stage{height:calc(100svh - 108px)}}
+#night{color:#ffcd84} @media(max-width:780px){.tools{max-width:69%}#spot{width:100%}#status{display:none}#stage{height:75svh}#player{bottom:6px}} #stage #walk{background:#f4bd74;color:#122f36}#pad,.walking #player,.walking #status{display:none}
+.walking #pad{display:block}.walking canvas{cursor:grab}.walking canvas:active{cursor:grabbing}
+#pad,#pad *{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#stick,#nav4,#height4,#hint4{position:absolute;color:white;display:flex;align-items:center;justify-content:center;background:#102c33df;border-radius:12px}
+#stick{bottom:27px;left:4%;width:124px;height:124px;border:2px solid #ffffffa8;border-radius:50%;background:radial-gradient(#193038b3,#15313c66);box-shadow:inset 0 0 0 11px #ffffff10}
+#knob{width:36%;height:36%;border-radius:50%;background:#ffce88;box-shadow:0 2px 7px #16262788}
+#height4{flex-direction:column;bottom:24px;right:3.5%;padding:4px;gap:3px}
+#height4 button{color:white;border:0;background:#fff1;min-width:55px;padding:10px 7px;font-size:13px}
+#height4 button:active,#height4 button.active{color:#13272f;background:#ffcb87}
+#height4 #rise,#height4 #lower{font-size:23px;line-height:1}
+#nav4{bottom:69px;left:50%;transform:translateX(-50%);padding:6px 11px;font:600 13px monospace;gap:8px;white-space:nowrap;pointer-events:none}
+#bearing{color:#ffc77a;font-size:21px;line-height:1}
+#hint4{bottom:22px;left:50%;transform:translateX(-50%);font-size:13px;padding:6px 12px;white-space:nowrap;pointer-events:none}
+#stage .tools{max-width:80%}#stage #spot{max-width:220px}#stage canvas{outline:none}
+#load{z-index:3}#load:empty{display:none}
+@media(max-width:940px),(pointer:coarse){#hint4{display:none}#nav4{bottom:24px;left:55%}#stick{width:105px;height:105px;bottom:20px}#height4{bottom:20px}}
+@media(max-width:780px){#stage .tools{max-width:71%}#stage .tools button{padding:7px 6px;font-size:11px}#stage #spot{max-width:none!important;width:100%}#stage .tools{justify-content:space-between}#stage #full{font-size:11px}#nav4{font-size:11px;padding:7px;left:55%}}
+#a3:fullscreen #stage{height:100svh;min-height:0}#a3:fullscreen .switches{display:none}
+@media(max-height:475px){#stage{height:92svh;min-height:318px}#height4{bottom:8px;flex-wrap:wrap}#height4 button{padding:7px}#stage #spot{width:155px}#nav4{bottom:12px}#hint4{display:none}}
+#a3.expanded{position:fixed;inset:0;z-index:128;background:#102c33}#a3.expanded #stage{height:100svh;min-height:0}#a3.expanded .switches{display:none}#quick button{min-height:41px}#quick{gap:7px}#quick button:hover{border-color:#14665f}#quick button:focus-visible{outline:2px solid #14665f}.grid+h3{margin-top:22px}#pov{display:flex;align-items:center;min-width:0;gap:3px}#pov button{font-size:21px;line-height:16px;padding:8px 10px}#pov select{min-width:0;flex:1}#walk{background:#ffe2a9;color:#1c3439}#walk[aria-pressed=true]{background:#edb154}
+#osm{font-size:11px;margin-left:auto;color:inherit}.vistas{gap:6px}.vistas button{min-height:39px}.vistas button:first-child{border-color:#158178}#filterF{padding:9px 12px;min-width:210px;border:1px solid #99b4ad;background:#fff;border-radius:5px}#front tr{cursor:pointer}#front tr:hover,#front tr:focus{background:#d4e8e0}#catalog{max-height:320px;overflow:auto}#catalog th{position:sticky;top:0;background:#143b3b;color:white}details{margin-top:26px}summary{cursor:pointer;font-weight:bold;color:#166a64}
+@media(max-width:780px){#pov{width:100%}#stage #pov button{font-size:20px;padding:7px 8px}#stage .tools{gap:4px}#stage .tools>button{padding:7px 5px}#osm{margin-left:0}}@media(max-width:395px){#stage .tools{max-width:74%;left:7px}#stage .tools>button{font-size:10px;padding:7px 4px}}
+#stage #halo{position:absolute;top:0;left:0;pointer-events:none;mix-blend-mode:screen;filter:blur(7px);opacity:.44}
+#stage #halo[hidden]{display:none}#eras{display:flex;position:absolute;right:3.5%;top:69px;background:#0b1525ed;padding:4px;border-radius:8px;gap:2px}
+#eras button{color:#e1f2ff;background:none;border:0}#eras button[aria-pressed=true]{background:#63e5dc;color:#071c2c}
+header,.panel,#full,#status{background:#0b1727ef}header em,header small{color:#63e5dc}#stage #walk,#player #play{background:#ffb775;color:#101727}
+#stage .tools{max-width:calc(93% - 92px)}#stage #full{padding:12px 15px}#player{background:#091627ed}#track{accent-color:#62ecdf}
+@media(max-width:780px){#eras{top:52px;flex-direction:column;right:2%}#eras button{padding:5px 9px;font-size:12px}#stage #full{padding:8px;right:2%}#stage .tools{max-width:calc(95% - 77px)}#stage .tools>button{font-size:11px}#stage #spot{width:110px}}
+body{background:#0c141f;color:#dce9ec;font-family:system-ui,sans-serif;font-size:16px}header{background:#09111c;border-bottom:1px solid #263340;padding:13px 3.2%}header>div{display:flex;align-items:center;gap:12px}header b{font-weight:720}header small,header a{color:#aac3cb}header a:hover{color:#74f5de}
+#stage{background:#121e30;height:clamp(500px,calc(100svh - 121px),1100px);isolation:isolate}
+#stage:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse 77% 77% at 50% 45%,transparent 45%,#06081850 100%)}
+#stage .panel,#eras,#stage #full,#stage #clear,#status,#pad{z-index:1}
+#stage #pad{position:absolute;inset:0;pointer-events:none}#stick,#height4{pointer-events:auto}
+#stage .panel,#eras,#stage #full,#stage #clear,#status{background:#071320e8;border:1px solid #a6cbd136;backdrop-filter:blur(10px);border-radius:9px}
+#stage .panel,#stage #eras{padding:5px}#stage #walk,#player #play{background:#87f2da;color:#0a2027}#stage .tools{left:3.2%;top:18px;gap:3px}
+#stage .tools button,#stage select,#stage #full,#eras button{font-size:14px}#stage .tools button,#stage select,#eras button{height:36px}
+#eras{right:calc(3.2% + 165px);top:18px}#stage #full{right:calc(3.2% + 55px);height:48px;top:18px}
+#stage #clear{position:absolute;right:3.2%;top:18px;width:46px;height:48px;padding:0;display:grid;place-items:center;color:white}
+#stage.clean .panel,#stage.clean #eras,#stage.clean #pad,#stage.clean #full,#stage.clean #status,#clear[aria-pressed=true] .slash{display:none!important}#stage.clean #clear{opacity:.44}
+#stage #player{left:3.2%;right:3.2%;bottom:20px;padding:9px 13px}#stage #status{bottom:89px;left:3.2%;font-size:12px}
+#player #play{height:38px}#stage #spot{width:190px}#stage button:hover,#eras button:hover{color:#88f3df}#stage #play:hover,#stage #walk:hover{background:#befff1;color:#102433}
+#eras button[aria-pressed=true],#newspots button[aria-pressed=true]{background:#74e6d1;color:#071c24}
+.switches{background:#101c2b;min-height:59px;border-bottom:1px solid #293748;color:#c5d3dc;padding:9px 3.2%;gap:16px}
+.switches input{accent-color:#60e2cd!important;width:15px;height:15px}#capas{position:relative;margin:0}summary,.tag,a{color:#7ae0d4}#capas summary{font-size:14px;font-weight:500;cursor:pointer}
+.layeropts{position:absolute;z-index:4;top:32px;left:0;display:grid;gap:10px;padding:16px;background:#101c2b;border:1px solid #465868;border-radius:8px;min-width:220px}
+#stats,#osm,.note,footer{color:#a9beca}#stats{font-size:12px}#osm{margin-left:12px}
+section{padding:36px 0;border-color:#2d404c}.grid div{border-color:#43606a;border-width:1px}h2{font-size:clamp(26px,3.4vw,43px);letter-spacing:-.04em}h3{margin-top:22px}.grid strong{font-size:20px;margin-bottom:8px;color:#f0f6f7}.grid,.intro5{color:#b1c7d2}.intro5{max-width:760px}
+main button,main select,main input{border-color:#3b5061;color:#dae5ed;background:#162433}main button:hover{background:#224349}#newspots button:nth-last-child(-n+12){order:-1}#newspots button:nth-last-child(-n+6){order:-2}#newspots{margin:24px 0;gap:8px}#newspots button{min-height:42px;font-size:14px}
+table{background:#101d2b}th{background:#254052}td{border-color:#263642}tr:hover,tr.flag,#front tr:hover,#front tr:focus{background:#27435a}#filterF{background:#162433;color:#fff}#filterF::placeholder{color:#a2b9c6}
+@media(max-width:1020px){#eras{right:3.2%;top:75px}#stage .tools{max-width:calc(94% - 164px)}#stage #spot{width:172px}}
+@media(max-width:780px){
+ header{padding:10px 3%}header>div{gap:6px}header svg{width:25px}header a{font-size:12px;margin-left:9px}header nav a:nth-child(n+3){display:none}
+ #stage{height:calc(100svh - 105px);min-height:472px}#stage .tools{left:9px;top:10px;gap:3px;max-width:calc(100% - 103px);padding:4px}#stage .tools button,#stage select,#stage #full,#eras button{height:32px;font-size:12px;padding:6px}
+ #stage #pov{flex:1 0 100%;max-width:100%}#stage #pov button{font-size:20px}#stage #spot{width:102px}#stage #clear,#stage #full{top:10px;right:8px;width:80px;height:37px}
+ #stage #clear{top:139px;height:32px}#eras{top:54px;right:8px;width:80px;padding:3px}#stage #player{padding:7px;bottom:10px;left:9px;right:9px;gap:4px}
+ #stage #play{font-size:12px;min-width:84px}#player #track{min-width:85px}#player #rev{font-size:12px;padding:6px}#stage #dist{min-width:49px;text-align:center;font-size:12px}
+ .switches{gap:6px 10px;min-height:52px;padding:8px}.switches label,#capas summary{font-size:12px}#capas .layeropts{left:auto;right:0}
+ #stats{margin-left:4px;font-size:11px}#osm{margin-left:auto}.switches input{margin:2px}#stage #nav4{left:54%;max-width:100px;font-size:10px}
+}
+@media(max-height:475px) and (orientation:landscape){
+ #stage{min-height:280px;height:90svh}#stage .tools{width:auto;max-width:calc(99% - 140px);left:5px;top:5px;gap:2px}#stage .tools #pov{flex:0 1 188px}#stage .tools button,#stage select,#stage #full,#eras button{font-size:11px;height:29px}#eras{top:51px;flex-direction:row;right:7px;width:auto}#stage #full,#stage #clear{top:5px;right:51px;width:70px;height:38px}#stage #clear{right:7px;width:38px}#stage #player{bottom:5px;padding:4px}#stage #status{display:none}#height4{bottom:4px}#stage.walking #eras{top:48px}#stage.walking #height4{bottom:5px}
+}
+@media(max-width:365px){#stage .tools>button{font-size:11px;padding:4px}header a{font-size:11px}}
+#quality{background:#162433;color:#c7f1ee;border:1px solid #365062;border-radius:5px;font-size:14px;padding:5px 7px}
+@media(max-width:780px){#quality{font-size:12px;max-width:106px}#capas .layeropts{left:auto;right:0}}
+.switches{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}.switches label{display:flex;align-items:center;gap:3px}
+#capas .layeropts{max-height:60vh;overflow:auto}
+@media(max-width:780px){.switches{gap:6px 9px}.switches #stats{order:9;margin:0}.switches #osm{order:10;margin-left:auto}#capas{position:static}.switches{position:relative}#capas .layeropts{top:96%;left:auto;right:9px;max-width:90vw}}
+#instruments{display:none;position:absolute;inset:0;pointer-events:none;z-index:1}
+#stage.cockpit #instruments,#stage.chase #instruments{display:block}
+#stage.chase .windshield,#stage.clean .console,#stage.chase #status,#stage.cockpit #status{display:none}
+.windshield{width:100%;height:100%;position:absolute;inset:0}
+.console{position:absolute;bottom:89px;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:space-between;gap:22px;min-width:365px;background:#081625ec;color:#bcdfec;letter-spacing:.04em;border:1px solid #5db8c681;border-radius:12px 12px 5px 5px;padding:8px 18px;font:12px ui-monospace,monospace;white-space:nowrap;box-shadow:0 2px 11px #00182366}
+.console b{color:#6bf8dd;font-size:24px;font-weight:500}.nextStop{text-align:center;min-width:135px}
+#destination{color:#ffda92;text-transform:uppercase;font-weight:700}.line{display:block;margin:5px auto;background:#364e63;height:2px}.line i{display:block;background:#7cfce8;height:2px}
+#stage.chase .console{bottom:89px;background:#071425d9}
+#stage #ride{color:#a3fbe6;background:#173544}
+@media(max-width:780px){
+ #stage #player{display:grid;grid-template-columns:auto auto auto 1fr;gap:4px}
+ #stage.walking #player{display:none}
+ #player #play{grid-column:1/2}#player #track{grid-column:2/4;width:100%;min-width:30px}#player #dist{grid-column:4;justify-self:center}
+ #stage #player select,#stage #player button{min-width:0;height:32px;font-size:12px;padding:3px;width:100%}
+ #stage #player #rev{white-space:nowrap;font-size:11px}
+ #stage .console{bottom:102px!important;min-width:0;width:min(91%,360px);padding:7px;gap:6px;letter-spacing:0;font-size:11px}
+ .nextStop{min-width:100px}#destination{max-width:132px;display:block;overflow:hidden;text-overflow:ellipsis}
+ .console b{font-size:17px}
+}
+@media(max-height:475px) and (orientation:landscape){
+ #stage #player{display:flex;flex-wrap:nowrap;gap:3px;bottom:4px}#stage #player>*{width:auto!important}#player #track{width:60px!important}
+ #stage .console{bottom:49px!important;font-size:11px;padding:4px 10px;min-width:280px;width:auto}.console b{font-size:15px}.line{margin:2px auto}
+}
+@media(max-height:475px) and (orientation:landscape){
+ header{height:39px;padding:3px 2%}header svg{height:25px}header b{font-size:17px}
+ #stage{height:calc(100svh - 40px);min-height:255px}
+ #stage #player{padding:4px 7px;bottom:5px;left:1%;right:1%}
+ #stage #player select,#stage #player button{font-size:11px;height:29px;padding:4px}
+ #stage #play{min-width:78px}#stage .console{bottom:51px!important}
+ #stage #player #track{min-width:38px}#stage .tools{padding:3px}
+}
+@media(max-width:560px) and (orientation:landscape){
+ #stage #player #dist,#stage #player #high{display:none}
+}
+@media(max-width:360px) and (orientation:portrait){
+ #stage #player{grid-template-columns:26% 18% 24% 1fr}#stage #player select,#stage #player button{font-size:11px}
+}
+#assets{margin-top:24px}#assets summary{cursor:pointer;color:#8af4e0;font-size:16px}#assetsList{display:flex;flex-wrap:wrap;gap:8px 18px}#assetsList a{color:#a5eceb;padding:6px 0}#assetsState{color:#b1c6cd}
+#wx{position:absolute;left:3.2%;top:76px;z-index:3;margin:0;font-size:14px;color:#edfaff}
+#wx [hidden]{display:none!important}
+#wx[hidden],#stage.clean #wx,#wx svg>*[class],#wx summary::-webkit-details-marker{display:none}
+#wx[data-sky=sun] .wxSun,#wx[data-sky=night] .wxMoon,#wx[data-sky=rain] .wxRain,#wx[data-sky=rain] .wxCloud,#wx[data-sky=cloud] .wxCloud{display:block}
+#wx summary,#wxBody{background:#071524f5;box-shadow:0 5px 20px #03122526;border:1px solid #b4d8e140;border-radius:10px}
+#wx summary{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;font-weight:500;color:#cff1f9;list-style:none;cursor:pointer}
+#wx summary b{font-weight:650;color:white}
+#wx summary svg:first-child{color:#8ed7ff}
+#wx[data-sky=sun] summary svg:first-child{color:#ffc472}
+#wx[open] summary svg:last-child{transform:rotate(180deg)}
+#wxBody{position:absolute;top:calc(100% + 6px);left:0;width:min(368px,94vw);padding:14px;max-height:calc(100svh - 244px);overflow:auto;overscroll-behavior:contain}
+#wx .wxRow{display:flex;align-items:center;justify-content:space-between;gap:5px}
+#wx strong{font-size:17px;color:white}
+#wx button,#wx select,#wx input[type=number]{color:#e2f7fc;border:1px solid #4a6779;background:#182f43;border-radius:6px;font-size:14px;padding:6px 8px;min-width:0;height:36px}
+#wx button:hover,#wx #wxTravel{background:#85f2db;color:#072328}
+#wx button:disabled{opacity:.52;cursor:default}
+#wx #wxClose{font-size:23px;border:0;background:none;color:white;line-height:1}
+#wx select{width:68%;appearance:none;background:#182f43 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' stroke='%2385f2db' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center}
+#wx #weatherSeed{width:87px;cursor:text;font-variant-numeric:tabular-nums}
+#wxHelp,#wxWet,#wxMsg:not(:empty){font-size:13px;line-height:1.45;margin:9px 0;color:#b6cbd9}
+#wx .wxSmall{font-size:12px;color:#d3e3ed}
+#wx #wxSeedRow,#wx #manualRain{margin-bottom:13px}
+#wx #wxSeek{width:100%;position:relative;height:24px;padding:0;border:none;background:none;display:block}
+#stage #wx canvas{position:static;display:block;width:100%;height:9px;border-radius:4px}
+#wxPin{position:absolute;top:3px;bottom:3px;width:3px;background:white;border-radius:4px;box-shadow:0 0 0 1.5px #041620;transform:translateX(-50%)}
+.wxLegend:before{content:'';display:inline-block;margin-right:5px;width:8px;height:8px;background:#fabc68;border-radius:100%}
+.wxLegend:nth-child(2):before{background:#86a2ab}.wxLegend:last-child:before{background:#32c5ff}
+#wx .wxButtons button{flex:1}#wx #wxMsg{color:#8df1d7;margin-bottom:0}
+@media(max-width:780px){#wx{left:9px;top:98px}#wx summary{font-size:13px;padding:6px 9px}#wxBody{max-height:max(200px,calc(100svh - 256px));width:min(94vw,362px);padding:10px}#wx button{padding:5px;font-size:13px}}
+@media(max-height:490px){#wx{top:54px;left:7px}#wx[open]{top:5px}#wx[open] summary{display:none}#wxBody{top:0;max-height:calc(100svh - 58px)}}
+#testStart{background:#123744;color:#90ffed;border:1px solid #36736f;padding:6px 12px;border-radius:6px;font-size:13px;font-weight:600}#testStart:hover{background:#215564}#testResult:not(:empty){order:12;flex:1 0 100%;font:13px/1.5 system-ui;color:#95f5e9;font-variant-numeric:tabular-nums}#testResult:empty{display:none}.switches{flex-wrap:wrap}
+</style></head><body>
+<header><div><svg aria-hidden="true" width="36" height="32" viewBox="0 0 36 32" fill="none"><path d="M2 26V12L10 20L18 4L26 20L34 12V26M2 29H34M18 12V26" stroke="#6ef4df" stroke-width="2.5" stroke-linejoin="round"/></svg><b>Montevideo <em>2127</em></b><small>Modelo Centro</small></div><nav><a href="#lugares">Vistas</a><a href="#mapa">Ortofoto</a><a href="#pista">Anchos</a><a href="#qa">Control</a></nav></header>
+<div id="a3"><div id="stage"><div id="load">Cargando el Centro de Montevideo…</div>
+<div class="panel tools"><div id="pov"><button id="backF" aria-label="Vista anterior">‹</button><select style="max-width:210px" id="spot" aria-label="Punto de vista"></select><button id="nextF" aria-label="Vista siguiente">›</button></div><button id="walk" aria-pressed="false">Explorar</button><button id="home">Inicio</button><button id="top">Cenital</button><button id="night">☾ Noche</button></div><button id="full">Ampliar</button>
+<details id="wx" data-sky="sun">
+<summary aria-label="Clima del recorrido">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g class="wxSun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+<path class="wxMoon" d="M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z"/>
+<path class="wxCloud" d="M6 15a4 4 0 0 1-.4-8 6.2 6.2 0 0 1 12 .7A3.7 3.7 0 1 1 18 15Z"/>
+<path class="wxRain" d="M8 18l-1 2m6-2-1 3m6-3-1 2"/></svg>
+<span>Clima</span><b id="wxNow">Soleado</b><svg width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+</summary>
+<div id="wxBody">
+<div class="wxRow"><strong>Clima en 18 de Julio</strong><button id="wxClose" aria-label="Cerrar clima">×</button></div>
+<label class="wxRow">Modo <select id="weatherMode"><option value="dynamic">Dinámico</option><option value="random">Aleatorio</option><option value="manual">Manual</option></select></label>
+<div id="wxHelp"></div>
+<label id="manualRain" hidden><input type="checkbox" id="rain"> Lluvia continua</label>
+<div class="wxRow" id="wxSeedRow"><label for="weatherSeed">Semilla</label><input id="weatherSeed" type="number" value="2115" inputmode="numeric" min="1" max="999999" step="1" required><button id="wxApply">Aplicar</button><button id="wxNew">Sortear</button></div>
+<div class="wxRow wxSmall"><span>Independencia</span><span>Ejido</span></div>
+<button id="wxSeek" aria-label="Ir a un punto del recorrido" title="Tocá para visitar una zona"><canvas id="wxStrip" width="360" height="12"></canvas><i id="wxPin"></i></button>
+<div class="wxRow wxSmall"><span class="wxLegend">Despejado</span><span class="wxLegend">Nubes</span><span class="wxLegend">Lluvia</span></div>
+<div id="wxWet"></div>
+<div class="wxRow wxButtons"><button id="wxSave">Guardar</button><button id="wxRestore">Recuperar</button><button id="wxTravel">Recorrer</button></div>
+<div id="wxMsg" role="status"></div>
+</div></details>
+<div id="eras" role="group" aria-label="Época"><button id="now" aria-pressed="false">Actual</button><button id="next" aria-pressed="true">2127</button></div><button id="clear" aria-pressed="false" aria-label="Ocultar controles" title="Ocultar controles"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3.4"/><path class="slash" d="M3 3L21 21"/></svg></button><div id="pad"><div id="stick"><div id="knob"></div></div>
+<div id="nav4"><span id="bearing">↑</span><span id="tele">A pie</span></div>
+<div id="height4"><button id="rise" aria-label="Subir">↑</button><button id="lower" aria-label="Bajar">↓</button><button id="land">Suelo</button><button id="speed">×1</button></div>
+<div id="hint4">WASD para moverte · Arrastrá para mirar · E / Q para volar · Mayús para acelerar</div></div>
+<div id="status">Arrastrá para girar · Rueda o pellizco para acercar</div>
+<div id="instruments" aria-hidden="true">
+<svg viewBox="0 0 1100 440" preserveAspectRatio="none" class="windshield">
+ <defs><linearGradient id="bodywork" x2="0" y2="1"><stop stop-color="#273449"/><stop offset=".6" stop-color="#0d1929"/><stop offset="1" stop-color="#050c17"/></linearGradient></defs>
+ <path d="M0 155L110 337L322 369H778L990 337L1100 155V440H0Z" fill="url(#bodywork)" stroke="#4d6676" stroke-width="3"/>
+ <path d="M0 193L94 343L315 381H785L1006 343L1100 193M0 309L43 352L294 393H806L1057 352L1100 309" stroke="#0b1424" stroke-width="6" fill="none"/>
+ <path d="M44 343L287 381M813 381L1056 343" stroke="#ffbc5f" stroke-width="2" fill="none"/>
+ <path d="M31 356L280 397M820 397L1069 356" stroke="#5bb8ba" stroke-width="2" fill="none"/>
+</svg>
+<div class="console"><div><b id="readSpeed">0</b> km/h</div><div class="nextStop"><span id="destination"></span><div class="line"><i id="routeFill"></i></div><span id="leftMeters"></span> m restantes</div><div><b id="readHeight">14</b> m</div></div>
+</div>
+<div id="player" class="panel"><button id="play">▶ Recorrer</button><input aria-label="Ubicación sobre la avenida" id="track" type="range" min="0" max="1088" value="0" step=".5"><output id="dist">0 m</output><select id="ride" aria-label="Cámara de viaje"><option value="normal">Vuelo</option><option value="taxi">Aerotaxi</option><option value="cabina">Cabina</option></select><select id="high" aria-label="Altura de vuelo"><option>12 m</option><option selected>14 m</option><option>16 m</option><option>45 m</option></select><select id="vel" aria-label="Velocidad"><option value="10">36 km/h</option><option value="20" selected>72 km/h</option><option value="40">144 km/h</option></select><button id="rev">Hacia Ejido →</button></div></div>
+<div class="bar switches"><select id="quality" aria-label="Calidad gráfica"><option value="auto">Automática</option><option value="eco">Ahorro</option><option value="fine">Detalle</option></select><label><input id="motion" type="checkbox" checked>Animación</label><label><input id="mist" type="checkbox">Bruma</label><label><input id="audio" type="checkbox">Sonido</label><details id="capas"><summary>Capas</summary><div class="layeropts"><label><input id="traffic" type="checkbox" checked>Vehículos</label><label><input id="people" type="checkbox" checked>Peatones</label><label><input id="only" type="checkbox">Aislar zona A</label><label><input id="mobi" type="checkbox" checked>Veredas y mobiliario</label><label><input id="za" checked type="checkbox">A</label><label><input id="zb" checked type="checkbox">B</label><label><input id="zc" checked type="checkbox">C</label><label><input id="marks" type="checkbox" checked>Fondo</label><label><input id="parks" type="checkbox" checked>Plazas y avenida</label><label><input id="sun" type="checkbox" checked>Sombras</label></div></details><button id="testStart">Probar a 144 km/h</button><span id="stats"></span><output id="testResult" aria-live="polite"></output><a id="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div></div>
+<main id="lugares">
+<section><div class="tag">Etapa 15 · Vida en la calle　/　Centro de Montevideo</div><h2>Cruces y paradas del Centro</h2><p class="intro5">En el cruce de Río Branco, mirá cómo frena el tránsito y se habilita la senda. Elegí Cordón para ver el desnivel junto a la calzada. Activá Animación para que avance el ciclo. Tocá Explorar para recorrer la cuadra a pie. Con Actual y 2127 podés comparar las fachadas desde el mismo punto. Los comercios son ficticios. Abrí Clima para ver los chaparrones sobre 18 de Julio. Tocá la franja de colores para visitar una zona o elegí Recorrer dentro del panel para repetir el viaje desde la plaza. Animación pausa el tiempo del entorno.</p><div class="bar vistas" id="newspots"></div>
+<div class="grid"><div><strong>Compará el mismo lugar</strong>Alterná entre Actual y 2127. En Capas podés ocultar vehículos o peatones. Para volar elegí Aerotaxi o Cabina y tocá Recorrer. El botón del ojo despeja la vista.</div>
+<div><strong>En el celular</strong>Mové el control izquierdo y arrastrá sobre la escena para mirar. Mantené las flechas para subir o bajar. Suelo te devuelve a pie y ×1 cambia la velocidad.</div>
+<div><strong>En la computadora</strong>Usá WASD para moverte y arrastrá el mouse para mirar. E sube, Q baja y la barra espaciadora te lleva al suelo. Mayús acelera y Esc sale de la exploración.</div></div>
+<p class="intro5">Para medir el rendimiento en este dispositivo, elegí <b>Probar a 144 km/h</b>. La prueba carga los 18 modelos y recorre 18 de Julio de noche, con lluvia y tránsito. Al finalizar, consultá los resultados bajo el visor. El percentil 95 (P95) indica cuánto tardó en dibujarse el 95 % de los cuadros como máximo.</p>
+<details id="assets"><summary>18 modelos 3D · Descargar GLB</summary>
+<p id="assetsState">Los modelos se cargan al entrar en el campo de visión.</p><div id="assetsList"></div></details>
+<h3>De Lapido a la plaza Fabini</h3><div class="bar vistas" id="fab"></div>
+<h3>Cagancha y la Columna de la Paz</h3><div class="bar vistas" id="paz"></div>
+<h3>Hacia la Intendencia</h3><div class="bar vistas" id="ejido"></div>
+<h3>El perfil de la ciudad</h3><div class="bar vistas" id="bay"></div><p class="note">Son vistas de referencia a distancia. Desde estas cuatro cámaras, Explorar te devuelve a pie a la plaza Independencia.</p>
+<h3>Plaza Independencia</h3><div id="quick" class="bar"></div>
+<details><summary>Buscar entre los 126 frentes y volúmenes añadidos</summary>
+<p>Buscá por nombre, padrón o estilo y elegí una fila para acercarte. Las cámaras se calculan desde la avenida. Es posible que otro edificio o un árbol tape parte de la vista. La altura corresponde al cuerpo de referencia sobre el suelo local. La página identifica la ficha municipal consultada. Los acabados y las aberturas son aproximaciones.</p>
+<div class="bar"><input id="filterF" type="search" aria-label="Buscar fachada" placeholder="Nombre, padrón o estilo"><span id="nF"></span></div>
+<div id="catalog" class="track"><table><thead><tr><th>Edificio</th><th>Padrón</th><th>Estilo</th><th>Fachada</th><th>Altura</th></tr></thead><tbody id="front"></tbody></table></div></details>
+<p class="note">Las ampliaciones, las plataformas y la iluminación del año 2127 son ficticias. Los controles cartográficos y las mediciones corresponden a la ciudad de referencia. La protección de edificios es una decisión de diseño basada en el inventario del modelo. El desgaste, los reflejos y las proyecciones de luz son efectos simulados. Sin WebGL 2, el modo compatible conserva la exploración con menor resolución, sin sombras dinámicas y con velocidad reducida. Las alturas y los contornos se apoyan en los datos municipales y de la IDE. Las fachadas, los detalles de la escultura y la vegetación son interpretaciones. El mausoleo se representa por sus accesos exteriores. Las colisiones se aproximan con polígonos y no incluyen todos los salientes.</p>
+<p class="note"><a href="https://imnube.montevideo.gub.uy/share/s/km2JXHibRGWj6ROysXkJaQ">Palacio Rinaldi · padrón 5020</a>　/　<a href="https://montevideo.gub.uy/monumento-al-general-jose-gervasio-artigas">Monumento a Artigas</a>　/　<a href="https://montevideo.gub.uy/areas-tematicas/cultura-y-tiempo-libre/teatro-solis">Teatro Solís</a></p></section>
+<section id="muestra"><div class="tag">Etapa 3　/　Ciudad actual</div><h2>El Salvo y las dos veredas de 18</h2><div class="grid"><div><strong>14 modelos</strong>El Palacio Salvo y trece frentes entre Andes y Convención. La cuadra piloto está integrada en la zona A.</div><div><strong>14 m de altura</strong>Usá Recorrer para volar desde la llegada a Andes. Invertí el sentido para ver la cuadra desde Convención. Activá Noche para comprobar las luces.</div><div><strong>7 fichas de la IM</strong>La muestra incluye el Jockey Club y el antiguo Bazar Mitre. De los seis frentes sin ficha, dos tienen referencia fotográfica parcial y cuatro son estimaciones. Los materiales son recreaciones.</div></div>
+<p>Elegí una fila para acercarte a la fachada. También podés girar, hacer zoom o explorar la torre desde el selector superior.</p><div class="track" id="modelos"></div>
+<p class="note">¹ Altura aproximada de la fachada sobre el terreno a pie de calle. Para el Salvo se indica el remate sobre el origen. ² Plantas altas representadas, sin contar entrepisos. La Torre incluye el nivel retirado. El Jockey Club tiene un cuerpo posterior más alto. Las aberturas, salientes, herrerías, azoteas y locales son interpretaciones de trabajo. No se confirmó el estado actual de cada frente. Se omitieron marcas y personas.</p>
+<h3>Control de la muestra</h3><p>En la franja de 8 a 30 m de altura, la menor separación lateral entre el eje de vuelo y los modelos de la cuadra fue de 12,12 m. Se midió a la altura del antiguo Cine Colonial. La distancia se refiere a un lado del eje.</p>
+<p class="note">Se contrastaron los planos de fachada con la huella municipal a lo largo de 31 cortes por frente. El mayor desfase muestreado fue de 0,37 m en el CdF. Esta prueba mide cuánto se simplificó el trazado de origen. La precisión absoluta de la ciudad sigue pendiente de verificación. La tabla de alturas de la etapa 2 se mantiene como referencia y el ZIP incluye el control específico de los 14 modelos.</p>
+<p class="note"><a href="https://www.impo.com.uy/bases/resoluciones/1144-1996">Palacio Salvo · descripción patrimonial</a>　/　<a href="https://imnube.montevideo.gub.uy/share/s/w4bB4eJySRC_UOwUmVTylw">Fichas IM · 18 de Julio</a>　/　<a href="https://cdf.montevideo.gub.uy/sala/sede-cdf-subsuelo">Sede del CdF</a>　/　<a href="https://www.montevideoantiguo.net/jockey-club/">Jockey Club y linderos</a></p></section><section><div class="tag">Plaza Independencia　/　18 de Julio　/　Ejido</div><h2>Base de referencia de la etapa 2</h2>
+<div class="grid"><div><strong>1.088 m</strong>Recorrido desde el eje de la plaza hasta Ejido. En Cagancha el vuelo toma la calzada sur para evitar la columna.</div><div><strong>4.184 volúmenes</strong>Huellas de la Intendencia y alturas estimadas con LiDAR de 2024. Una construcción puede ocupar varias siluetas.</div><div><strong>105,34 m</strong>Parte superior del Salvo sobre el origen. El valor del vuelo anterior fue de 105,2 m sobre el terreno local. Las bases de comparación difieren ligeramente.</div></div>
+<p class="note">Esta maqueta sirve para revisar escala, trazado y visibilidad. Los remates, monumentos, jardines, árboles y marcas viales son referencias simplificadas. Las diez vistas de control de la etapa 4 corresponden a cámaras de control desde la calle y el mirador. El fondo representa siluetas para orientarse a distancia.</p></section>
+<section id="mapa"><div class="tag">Control en planta　/　Norte arriba</div><h2>Huellas y trazado sobre la ortofoto</h2><div class="bar"><select id="site" aria-label="Sector"></select><button id="less">−</button><button id="more">+</button><label><input id="fp" type="checkbox" checked>Huellas</label><label><input id="axes" type="checkbox" checked>Ejes</label><label><input id="xs" type="checkbox" checked>Secciones</label><button id="photo">Solo foto</button></div>
+<canvas id="ortho"></canvas><div id="overlay">Cian · contorno de volumen　/　Amarillo · eje IM　/　Coral · ancho entre huellas</div><p class="note">Arrastrá el plano o usá la rueda. IDE Uruguay, ortoimágenes urbanas 2017–2018, mosaico a 0,50 m por píxel. Las líneas pertenecen a capas de otras fechas. Los techos altos pueden aparecer desplazados por la perspectiva.</p></section>
+<section id="pares"><div class="tag">Diez comparaciones cenitales　/　Norte arriba</div><h2>La foto y el modelo a la misma escala</h2>
+<div class="bar"><button id="prevpair" aria-label="Sector anterior">←</button><select id="pairsel" aria-label="Comparación"></select><button id="nextpair" aria-label="Sector siguiente">→</button><span id="escala"></span></div>
+<div class="pair"><div><h3>Ortofoto IDE · 2017–2018</h3><canvas width="800" height="600" style="width:100%;height:auto" id="real"></canvas></div><div><h3>Render ortográfico · todas las capas</h3><canvas width="800" height="600" style="width:100%;height:auto" id="model"></canvas></div></div>
+<p class="note">El encuadre es idéntico en planta. La inclinación de las fachadas en la fotografía y los cambios entre vuelos pueden afectar la correspondencia. Falta contrastar las vistas desde la calle y desde el mirador con fotos tomadas desde las mismas posiciones.</p></section>
+<section id="pista"><div class="tag">Secciones transversales　/　metros</div><h2>Espacio disponible para la pista</h2><p>Los anchos se calcularon al 25 %, 50 % y 75 % de cada tramo. La tabla muestra la mediana y el menor valor de calzada observado en esos tres cortes. Seleccioná una fila para localizar el tramo en el plano.</p><div class="track" id="tabla"></div>
+<p class="note">La columna de inventario suma ambos sentidos. En Fabini y Cagancha se informa solo esa suma por la apertura de las plazas. La separación entre huellas es una aproximación en planta. El ancho entre fachadas puede reducirse por los salientes. Cuareim–Yí presenta la mayor discrepancia.</p><p>En los 544 segmentos del recorrido, entre 8 y 30 m de altura, la menor separación horizontal estimada entre el eje y la geometría de la maqueta fue de 6,16 m. Se midió junto a la Columna de la Paz, a unos 674 m de la salida. Es una distancia desde el eje hacia un lado. Se incluyeron los salientes y árboles modelados.</p></section>
+<section><div class="tag">Perfil longitudinal　/　metros relativos al origen</div><h2>Relieve y silueta de la avenida</h2><canvas id="profile"></canvas>
+<p class="note">Máximos de los retornos LiDAR a cada lado de una línea de referencia recta, entre 12 y 36 m del centro, cada 2 m. Incluye arbolado, antenas y equipos. La curva de vuelo sigue el eje de la calle, con un desvío en Cagancha.</p></section>
+<section id="qa"><div class="tag">Comprobaciones y límites</div><h2>Qué precisión tiene la base</h2>
+<div class="grid"><div><h3>Calzada y terreno</h3>La diferencia absoluta mediana frente al inventario es 0,14 m en diez tramos. Entre el terreno IDE y el suelo LiDAR es 0,03 m en 544 muestras del corredor. La comparación de suelo incluyó celdas de 2 m.</div><div><h3>Ortofoto</h3>En 60 cortes, el borde de mayor contraste quedó a una mediana de 1,30 m del cordón de la IM. El error cuadrático medio fue 1,42 m. Sombras y vehículos pueden dominar ese borde. No se certifica la tolerancia de ±0,50 m.</div><div><h3>Alturas</h3>En 4.183 siluetas con ambos vuelos, la diferencia absoluta mediana entre percentiles 68 fue 0,14 m. El error cuadrático medio fue 3,54 m. Esta prueba detecta discrepancias de cubierta. No certifica cada remate.</div></div>
+<div class="pair"><div><h3>Georreferencia</h3><p>EPSG:32721 · WGS84 / UTM 21 Sur<br>573.203,446 m E · 6.137.040,063 m N<br>−34,906433775° · −56,198705161°<br>Cota de referencia del terreno IDE de 21,135 m.</p><p>+X este, +Y arriba, −Z norte. El origen corresponde al extremo del eje 6606405 en la plaza. La nube de 2024 dio 21,14 m de mediana en un radio de un metro.</p></div><div><div class="track" id="files"></div><p class="note">LOD1 sustituye el nivel principal de su zona. LOD2 solo contiene 24 hitos de la avenida. Con LOD0 el conjunto suma 499.563 triángulos. En pantallas táctiles pequeñas el visor reduce el detalle del relieve y prioriza los edificios cercanos. Los pesos excluyen los mapas compartidos.</p></div></div></section>
+<section><div class="tag">Dos campañas　/　metros sobre la base local</div><h2>Alturas de referencia de la etapa 2</h2><p>La columna Modelo indica la altura adoptada en la etapa 2 para el cuerpo o su remate. P68 y P99 indican la altura por debajo de la cual se encuentran el 68 % y el 99 % de las muestras. En edificios escalonados describen partes distintas de la cubierta.</p><div class="track" id="alturas"></div>
+<p class="note">IM · LiDAR 2024. IDE · superficie 2017–2018. Los máximos pueden incluir antenas, árboles o bordes de edificios vecinos. En el Palacio Municipal se excluyó la antena de la altura del cuerpo. En el antiguo Banco de Londres los valores superiores están concentrados en el borde y requieren revisión. Las dos torres del Victoria Plaza se comparan por separado.</p></section>
+<footer>Intendencia de Montevideo · <a href="https://sig.montevideo.gub.uy/lidar-2024.html">LiDAR 2024</a>, siluetas, vialidad y espacios públicos. IDE Uruguay · <a href="https://catalogodatos.gub.uy/dataset/ide-ortofotos-urbano">Ortoimágenes y modelos digitales de terreno y superficie de cobertura urbana</a> · Licencia de Datos Abiertos – Uruguay. Transformaciones propias de coordenadas, mosaico, recorte, muestreo y modelado. Corte del trabajo al 28/12/2026. Geometría adicional y atlas de materiales de creación propia. Visor con Three.js bajo licencia MIT.</footer></main>
+<script>const cityFile="@@CITY@@",terrainFile="@@TERRAIN@@",textureFiles=@@TEXTURES@@,rawData="@@DATA@@",photoURL="data:image/jpeg;base64,@@IMG@@";</script><script>@@APP@@</script></body></html>
