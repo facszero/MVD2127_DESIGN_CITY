@@ -1,0 +1,9 @@
+# Conservar los bytes originales de la entrega y su manifiesto SHA-256.
+/MODELO_CENTRO/** -text
+*.glb binary
+*.blend binary
+*.gz binary
+*.zip binary
+*.jpg binary
+*.png binary
+*.webp binary
