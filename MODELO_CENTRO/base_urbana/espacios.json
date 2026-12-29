@@ -1,0 +1,110 @@
+[
+ {
+  "nombre": "Plaza Fabini y El Entrevero",
+  "id": "ctr_A_18dejulio_0_plaza_fabini_y_el_entrevero_LOD0",
+  "triangulos": 7580,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados",
+  "archivo_individual": "iconos/plaza_fabini_y_el_entrevero.glb",
+  "traslacion_icono": [
+   406.956787109375,
+   5.803221702575684,
+   -87.36324310302734
+  ]
+ },
+ {
+  "nombre": "Plaza Cagancha y Columna de la Paz",
+  "id": "ctr_A_18dejulio_0_plaza_cagancha_y_columna_de_la_paz_LOD0",
+  "triangulos": 4426,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados",
+  "archivo_individual": "iconos/plaza_cagancha_y_columna_de_la_paz.glb",
+  "traslacion_icono": [
+   669.8659057617188,
+   9.316216468811035,
+   -52.92759323120117
+  ]
+ },
+ {
+  "nombre": "Fuente de los Candados",
+  "id": "ctr_A_18dejulio_0_fuente_de_los_candados_LOD0",
+  "triangulos": 1602,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados",
+  "archivo_individual": "iconos/fuente_de_los_candados.glb",
+  "traslacion_icono": [
+   872.5286865234375,
+   9.273841857910156,
+   -77.90415954589844
+  ]
+ },
+ {
+  "nombre": "Explanada y David",
+  "id": "ctr_A_18dejulio_0_explanada_y_david_LOD0",
+  "triangulos": 1544,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados",
+  "archivo_individual": "iconos/explanada_y_david.glb",
+  "traslacion_icono": [
+   1147.252197265625,
+   10.988680839538574,
+   -50.20257568359375
+  ]
+ },
+ {
+  "nombre": "Calle y mobiliario",
+  "id": "ctr_A_18dejulio_0_calle_y_mobiliario_LOD0",
+  "triangulos": 13940,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados"
+ },
+ {
+  "nombre": "Arbolado de la avenida",
+  "id": "ctr_A_18dejulio_0_arbolado_de_la_avenida_LOD0",
+  "triangulos": 3692,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados"
+ },
+ {
+  "nombre": "Avenida del Libertador",
+  "id": "ctr_A_18dejulio_0_avenida_del_libertador_LOD0",
+  "triangulos": 6240,
+  "fuentes": [
+   "IM",
+   "IDE",
+   "OSM"
+  ],
+  "fecha": "2026-12-28",
+  "confianza": "media en ubicación, baja en acabados"
+ }
+]

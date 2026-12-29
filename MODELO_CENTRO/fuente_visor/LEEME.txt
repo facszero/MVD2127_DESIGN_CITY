@@ -1,0 +1,9 @@
+Desde fuente_visor, con Node.js, npm y Python 3, ejecutá en orden
+
+npm ci
+npx esbuild appF.js --bundle --minify --legal-comments=inline --outfile=bundleF.js
+python compilar.py
+
+Se regenera dist/index.html en la raíz del proyecto con la geometría compactada de streamF.gz, el terreno, las texturas y la ortofoto locales. No se requieren estas herramientas para abrir el HTML ya incluido.
+
+Para mostrar los dieciocho modelos de la etapa 14.1, conservá dist/modelos/ junto a dist/index.html. Serví dist/ por HTTP, por ejemplo con python -m http.server --directory dist 8000 desde la raíz. Abrir el HTML con file:// puede impedir que el navegador acceda a los GLB.

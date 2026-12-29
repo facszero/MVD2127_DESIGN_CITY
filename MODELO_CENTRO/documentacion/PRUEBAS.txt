@@ -1,0 +1,112 @@
+
+  ../check.mjs  671.1kb
+
+⚡ Done in 70ms
+{ towers: 32, bridges: 7, pads: 5, fronts: 50, screens: 25 }
+triangles per frame (without road) 47172 new volume clearance tests 52248
+peak animated triangles in street test 7410 mobile remaining before terrain { triangles: 186228, calls: 126 }
+lateral samples 200284
+peak batch with taxi and rain 8572
+
+  ../check-barrios.mjs  674.6kb
+
+⚡ Done in 63ms
+{
+  issues: Set(0) {},
+  fronts: 1000,
+  buildings: 836,
+  streets: 24,
+  metres: 12546.822111873811,
+  minHeight: 0.14884038955826995,
+  units: 2268,
+  shops: 763,
+  doors: 919,
+  housing: 586,
+  roofs: 423,
+  cells: 345
+}
+{ low: true, eco: true, peak: 18490, draws: 20 }
+{ low: true, eco: false, peak: 30814, draws: 31 }
+{ low: false, eco: false, peak: 51054, draws: 43 }
+
+  ../check-libertador.mjs  588.4kb
+
+⚡ Done in 72ms
+{
+  buildings: 8,
+  fronts: 13,
+  span: 281.60789862824174,
+  shopWindows: 36,
+  entrances: 13,
+  signs: 19,
+  styles: 7,
+  triangles: 22850,
+  minHeight: 0.16315269332100923
+}
+
+  ../check-clima.mjs  595.3kb
+
+⚡ Done in 74ms
+Viaje a 72 km/h [
+  { x: 0, wet: false },
+  { x: 156, wet: true },
+  { x: 362, wet: false },
+  { x: 622, wet: true },
+  { x: 810, wet: false }
+]
+Clima comprobado, celdas en secado 3987
+
+  ../check-modelos.mjs  883.1kb
+
+⚡ Done in 95ms
+{ mobile: true, cpu: false, eco: true, peak: 23938, calls: 11 }
+{ mobile: true, cpu: false, eco: false, peak: 45911, calls: 18 }
+{ mobile: false, cpu: true, eco: true, peak: 23938, calls: 11 }
+{ mobile: false, cpu: true, eco: false, peak: 33947, calls: 15 }
+{ mobile: false, cpu: false, eco: true, peak: 23938, calls: 11 }
+{ mobile: false, cpu: false, eco: false, peak: 104896, calls: 30 }
+Models verified 18
+
+  ../check-transito.mjs  5.2kb
+
+⚡ Done in 3ms
+{
+  gap: 1.3500000000029106,
+  margin: 3.149999999999318,
+  stops: 97186,
+  maxBrake: 3.592495639115967,
+  red: 0,
+  conflict: 0
+}
+
+  ../check-cordones.mjs  622.7kb
+
+⚡ Done in 57ms
+{
+  step: 2,
+  peak: 17495,
+  walls: 5890,
+  full: 5812,
+  slopes: 64,
+  furniture: 106,
+  people: 32
+}
+{
+  step: 1,
+  peak: 40108,
+  walls: 12910,
+  full: 12818,
+  slopes: 74,
+  furniture: 106,
+  people: 32
+}
+{ troncos: 167, verticesDeVentana: [ 181984, 48446 ] }
+{ walks: 104, streets: 22, steps: 2600, vehicles: 11 }
+{
+  muestras: 117531,
+  tramos: 4080,
+  humedos: 2377,
+  secos: 1709,
+  prismas: 2219,
+  cajas: 368
+}

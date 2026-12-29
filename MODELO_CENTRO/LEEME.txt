@@ -1,0 +1,31 @@
+MONTEVIDEO 2127    /    MODELO CENTRO    /    1.0
+Cierre técnico del entorno · 29 de diciembre de 2026
+
+PRIMER RECORRIDO
+
+Extraé el ZIP completo. En una computadora, abrí ABRIR_CENTRO.html con Chrome, Edge o Firefox actualizado. Lleva la ciudad y los 18 modelos incrustados. Esperá a que aparezca Río Branco. Para comparar el cordón, elegí Cordón · Paraguay y alterná Actual y 2127.
+
+Si preferís usar archivos separados, ejecutá «python iniciar.py» con Python 3. El navegador abrirá un servidor local. Dejá la consola abierta mientras recorrés la ciudad y cerrá con Ctrl+C. Para publicar el visor en tu propio servidor copiá solamente dist/ con su estructura completa. Evitá abrir dist/index.html mediante doble clic porque las políticas del navegador pueden impedir la carga de los GLB separados.
+
+Visor en línea
+https://montevideo-2127-etapa-5.facs-zero.chatgpt.site/
+
+Prueba en el celular
+https://montevideo-2127-etapa-5.facs-zero.chatgpt.site/#prueba
+
+Elegí Probar a 144 km/h. Mantené el visor en primer plano hasta llegar a Ejido. Dejá los controles quietos durante la prueba. El resultado aparece debajo del visor. Probá Automática y luego Ahorro con la misma orientación de pantalla. Si aparece Modo compatible, el navegador está dibujando por software. Para correr en tiempo real usá aceleración WebGL 2.
+
+CONTROLES
+
+Explorar inicia la caminata. Usá WASD, arrastre o flechas, Q y E para bajar o subir, Mayús para acelerar, espacio para volver al suelo y Esc para salir. En celular usá el mando izquierdo y arrastrá la vista con la otra mano. Recorrer activa el vuelo. Elegí cámara, velocidad y altura. Animación pausa el entorno. Clima permite reproducir las zonas de lluvia por semilla. Sonido activa la síntesis ambiental.
+
+PARA INTEGRAR
+
+• PROMPT_MAESTRO.md reúne el encargo actualizado. El archivo inicial queda en documentacion/PROMPT_ORIGINAL.md.
+• documentacion/INTEGRACION.md explica escala, módulos, compatibilidad y límites. Hay un ejemplo JavaScript y una prueba sin navegador en integracion/verificar.mjs.
+• documentacion/CIERRE.md registra resultados y pendientes. README.md describe el desarrollo por etapas.
+• integracion/Centro_estatico.glb y centro_terreno_calles.glb se importan juntos para editar el mapa actualizado. base_urbana/ contiene el proyecto de Blender de referencia y los hitos individuales.
+• dist/modelos/ reúne los 18 GLB optimizados. fuente_visor/ contiene la lógica de 2127. Los efectos, las luces, el clima y la circulación se ejecutan por código.
+• FUENTES.txt y THREE-LICENSE.txt contienen créditos y condiciones. Para comprobar el contenido después de extraer, ejecutá «python herramientas/verificar.py».
+
+El escenario cubre un tramo abierto. El vehículo del jugador, sus rivales, daños, reglas y física de carrera corresponden al motor receptor.

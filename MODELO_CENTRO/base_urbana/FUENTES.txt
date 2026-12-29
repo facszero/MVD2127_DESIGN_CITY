@@ -1,0 +1,59 @@
+Montevideo 2127   /   Créditos de los insumos de la etapa 2
+
+Intendencia de Montevideo, Servicio de Geomática y capas del SIG municipal.
+LiDAR de octubre y noviembre de 2024. Seis archivos LAZ de la grilla pública.
+https://sig.montevideo.gub.uy/lidar-2024.html
+Siluetas de construcciones derivadas del mismo vuelo. La silueta y la nube de puntos comparten procedencia.
+https://geoweb.montevideo.gub.uy/geonetwork/srv/api/records/dd0fed86-9bc9-4bda-92a0-68a2eef6d3b4
+Cartografía municipal de aceras, vías, inventario vial, manzanas, espacios públicos y arbolado. Información patrimonial del anexo de la etapa 1. Datos abiertos IM, referencia municipal de reutilización 640/10.
+https://montevideo.gub.uy/app/geoserver/ows
+
+Infraestructura de Datos Espaciales de Uruguay. Cobertura urbana 2017–2018. Seis hojas. Ortoimágenes, modelo digital de terreno y modelo digital de superficie. Licencia de Datos Abiertos de Uruguay.
+https://catalogodatos.gub.uy/dataset/ide-ortofotos-urbano
+
+Los enlaces a las hojas, grillas, archivos de puntos y consultas WFS se encuentran en el objeto fuentes de centro.json. El procesamiento incluye reproyección, recorte, mosaico, simplificación, estadísticas, interpretación de algunos remates, triangulación y composición de las vistas. Los modelos y controles son derivados de trabajo sin aval institucional.
+
+El visor y las capturas usan Three.js. Se adjunta la licencia MIT.
+
+ETAPA 3    /    28 de diciembre de 2026
+Fichas patrimoniales de la IM, relevamiento 2024, anexo 2_3 de marzo de 2025, páginas 10, 11, 12, 27, 28, 29 y 30.
+https://imnube.montevideo.gub.uy/share/s/w4bB4eJySRC_UOwUmVTylw
+Resolución 1144/996, numerales XI a XV. Recova, cuerpo de ocho niveles, mansardas, torre y galerías.
+https://www.impo.com.uy/bases/resoluciones/1144-1996
+Mario Palanti. La búsqueda de una nueva arquitectura. Estudio del Palacio Salvo, pág. 142.
+https://sedici.unlp.edu.ar/handle/10915/69599
+Centro de Fotografía. Uso de la sede en Av. 18 de Julio 885.
+https://cdf.montevideo.gub.uy/sala/sede-cdf-subsuelo
+Referencia visual de la portada del Jockey Club y edificios contiguos, Montevideo Antiguo.
+https://www.montevideoantiguo.net/jockey-club/
+Referencia visual del Salvo desde la plaza.
+https://commons.wikimedia.org/wiki/File:Palacio_Salvo_Montevideo-Uruguay.JPG
+Consulta visual de detalles de la torre en fotografías de archivo de Getty Images y vistas públicas de la plaza. Las fotografías de consulta y de las fichas no forman parte de la entrega. Permisos de redistribución de esas fotografías sin verificar. Los mapas de material fueron diseñados para esta muestra, sin transferir píxeles de las fotos ni extraer geometría de servicios comerciales.
+
+ETAPA 4.1    /    28 de diciembre de 2026
+Palacio Rinaldi. Documentación municipal y guía de arquitectura de la SAU.
+https://imnube.montevideo.gub.uy/share/s/km2JXHibRGWj6ROysXkJaQ
+https://www.sau.org.uy/wp-content/uploads/guia_arquitectonica_y_urbanistica_cuarta_edicion-1.pdf#page=138
+Teatro Solís. Descripción del pórtico de ocho columnas y del frente.
+https://montevideo.gub.uy/areas-tematicas/cultura-y-tiempo-libre/teatro-solis
+Monumento al General José Gervasio Artigas. Descripción municipal del conjunto.
+https://montevideo.gub.uy/monumento-al-general-jose-gervasio-artigas
+Geometrías, mapas de palma, piedra, vidrio, agua y rotulación elaborados para la maqueta.
+
+Etapa 4 completa · 28 de diciembre de 2026
+Inventario de la avenida de la Intendencia de Montevideo, anexo 2_3. Páginas individuales indicadas en referencia_fachada de avenida.json. Consulta de aspecto, composición, niveles y protección. Las fotografías de las fichas no se incorporaron a los mapas de textura.
+https://imnube.montevideo.gub.uy/share/s/w4bB4eJySRC_UOwUmVTylw
+
+Centro de Fotografía, Arquitecturas ausentes. Sustitución del Palacio Jackson en Cagancha.
+https://cdf.montevideo.gub.uy/system/files/descargas_exposiciones/arquitecturas_ausentes_expo_0.pdf#page=5
+Intendencia de Montevideo y Descubrí Montevideo. Referencias descriptivas y de escala.
+https://montevideo.gub.uy/areas-tematicas/turismo/mirador-panoramico/torre-de-las-telecomunicaciones
+https://montevideo.gub.uy/areas-tematicas/turismo/cerro-de-montevideo-y-fortaleza
+https://montevideo.gub.uy/fuente-el-entrevero
+https://www.descubrimontevideo.uy/fuente-de-los-candados
+https://cdf.montevideo.gub.uy/fotografias/palacio-municipal
+
+© OpenStreetMap contributors · ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Datos de 27 de diciembre de 2026. Consulta de costa, muelles, hitos, espacios públicos y señales. contexto_OSM.json incluye los contornos exteriores simplificados, identificador de vía, etiquetas de altura disponibles y pares [este, norte] en metros relativos al origen UTM del proyecto. Los datos derivados de OSM se distribuyen bajo ODbL 1.0. Las alturas faltantes de fondo son estimaciones de ambientación. Las fuentes IM e IDE conservan los créditos y condiciones indicados en los apartados anteriores.

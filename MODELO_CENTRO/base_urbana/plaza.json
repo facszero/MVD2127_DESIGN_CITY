@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ctr_A_plazaindependencia_5020_palacio_rinaldi_LOD0",
+    "nombre": "Palacio Rinaldi",
+    "gids": [
+      185758092,
+      185778384
+    ],
+    "padrones": [
+      5020
+    ],
+    "triangulos": 2814,
+    "ventanas": 175,
+    "iluminadas": 75,
+    "cota_maxima_m": 43.08,
+    "archivo_individual": "iconos/palacio_rinaldi.glb",
+    "traslacion_icono": [
+      17.98619842529297,
+      -1.5,
+      -23.85219955444336
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_5682_torre_ejecutiva_LOD0",
+    "nombre": "Torre Ejecutiva",
+    "gids": [
+      185801029,
+      185801036,
+      185801030
+    ],
+    "padrones": [
+      5682,
+      5683,
+      5684
+    ],
+    "triangulos": 3500,
+    "ventanas": 224,
+    "iluminadas": 95,
+    "cota_maxima_m": 56.7,
+    "archivo_individual": "iconos/torre_ejecutiva.glb",
+    "traslacion_icono": [
+      -130.97860717773438,
+      -3.5799999237060547,
+      92.885009765625
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_5680_anexo_de_la_torre_ejecutiva_LOD0",
+    "nombre": "Anexo de la Torre Ejecutiva",
+    "gids": [
+      185801031,
+      185801032,
+      185801033,
+      185801034,
+      185801037,
+      185801023
+    ],
+    "padrones": [
+      5680,
+      5686,
+      5679,
+      5687,
+      5688,
+      5685
+    ],
+    "triangulos": 1240,
+    "ventanas": 38,
+    "iluminadas": 16,
+    "cota_maxima_m": 18.2,
+    "archivo_individual": "iconos/anexo_de_la_torre_ejecutiva.glb",
+    "traslacion_icono": [
+      -121.11210632324219,
+      -4.300000190734863,
+      130.37750244140625
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_5691_palacio_estevez_LOD0",
+    "nombre": "Palacio Estévez",
+    "gids": [
+      185800657
+    ],
+    "padrones": [
+      5691
+    ],
+    "triangulos": 2256,
+    "ventanas": 77,
+    "iluminadas": 33,
+    "cota_maxima_m": 21.0,
+    "archivo_individual": "iconos/palacio_estevez.glb",
+    "traslacion_icono": [
+      -66.7926254272461,
+      -4.0,
+      85.86463165283203
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_4909_radisson_victoria_plaza_LOD0",
+    "nombre": "Radisson Victoria Plaza",
+    "gids": [
+      185774521
+    ],
+    "padrones": [
+      4909
+    ],
+    "triangulos": 3356,
+    "ventanas": 680,
+    "iluminadas": 290,
+    "cota_maxima_m": 74.48,
+    "archivo_individual": "iconos/radisson_victoria_plaza.glb",
+    "traslacion_icono": [
+      -76.08574676513672,
+      -3.0199999809265137,
+      -76.50868225097656
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_4905_victoria_plaza_norte_LOD0",
+    "nombre": "Victoria Plaza norte",
+    "gids": [
+      185774520
+    ],
+    "padrones": [
+      4905
+    ],
+    "triangulos": 3246,
+    "ventanas": 511,
+    "iluminadas": 218,
+    "cota_maxima_m": 90.3,
+    "archivo_individual": "iconos/victoria_plaza_norte.glb",
+    "traslacion_icono": [
+      -88.50737762451172,
+      -10.0,
+      -146.29052734375
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_5633_edificio_ciudadela_LOD0",
+    "nombre": "Edificio Ciudadela",
+    "gids": [
+      185766133,
+      185766149,
+      185774363
+    ],
+    "padrones": [
+      5633,
+      194071,
+      5634
+    ],
+    "triangulos": 4066,
+    "ventanas": 1157,
+    "iluminadas": 493,
+    "cota_maxima_m": 81.2,
+    "archivo_individual": "iconos/edificio_ciudadela.glb",
+    "traslacion_icono": [
+      -226.434814453125,
+      -3.0,
+      51.35164260864258
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_5638_teatro_solis_LOD0",
+    "nombre": "Teatro Solís",
+    "gids": [
+      185766893
+    ],
+    "padrones": [
+      5638
+    ],
+    "triangulos": 5993,
+    "ventanas": 206,
+    "iluminadas": 88,
+    "cota_maxima_m": 23.44,
+    "archivo_individual": "iconos/teatro_solis.glb",
+    "traslacion_icono": [
+      -211.00808715820312,
+      -8.0,
+      157.75148010253906
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_0_puerta_de_la_ciudadela_LOD0",
+    "nombre": "Puerta de la Ciudadela",
+    "gids": [],
+    "padrones": [],
+    "triangulos": 1276,
+    "ventanas": 0,
+    "iluminadas": 0,
+    "cota_maxima_m": 14.79,
+    "archivo_individual": "iconos/puerta_de_la_ciudadela.glb",
+    "traslacion_icono": [
+      -193.44589233398438,
+      -0.550000011920929,
+      8.063471794128418
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_0_artigas_y_accesos_al_mausoleo_LOD0",
+    "nombre": "Artigas y accesos al mausoleo",
+    "gids": [],
+    "padrones": [],
+    "triangulos": 4028,
+    "ventanas": 0,
+    "iluminadas": 0,
+    "cota_maxima_m": 17.23,
+    "archivo_individual": "iconos/artigas_y_accesos_al_mausoleo.glb",
+    "traslacion_icono": [
+      -97.59918975830078,
+      0.06999972462654114,
+      7.233582496643066
+    ]
+  },
+  {
+    "id": "ctr_A_plazaindependencia_4791_frentes_perimetrales_LOD0",
+    "nombre": "Frentes perimetrales",
+    "gids": [
+      185774525,
+      185774530,
+      185774526,
+      185774523,
+      185774535,
+      185774524,
+      185758144,
+      185758186,
+      185758093,
+      185758145,
+      185758166,
+      185778385,
+      185758138,
+      185758139,
+      185758185,
+      185774539,
+      185774546,
+      185774548
+    ],
+    "padrones": [
+      4791,
+      4793,
+      4794,
+      4795,
+      4796,
+      4797,
+      5008,
+      5022,
+      5017,
+      5018,
+      5019,
+      5846,
+      5847,
+      5848,
+      4697,
+      4700,
+      4701
+    ],
+    "triangulos": 20810,
+    "ventanas": 2690,
+    "iluminadas": 1146,
+    "cota_maxima_m": 50.69
+  },
+  {
+    "id": "ctr_A_plazaindependencia_0_pavimento_jardines_y_fuentes_LOD0",
+    "nombre": "Pavimento jardines y fuentes",
+    "gids": [],
+    "padrones": [],
+    "triangulos": 6345,
+    "ventanas": 0,
+    "iluminadas": 0,
+    "cota_maxima_m": 3.06
+  },
+  {
+    "id": "ctr_A_plazaindependencia_0_palmeras_LOD0",
+    "nombre": "Palmeras",
+    "gids": [],
+    "padrones": [],
+    "triangulos": 6090,
+    "ventanas": 0,
+    "iluminadas": 0,
+    "cota_maxima_m": 20.74
+  },
+  {
+    "id": "ctr_A_plazaindependencia_0_bancos_y_faroles_LOD0",
+    "nombre": "Bancos y faroles",
+    "gids": [],
+    "padrones": [],
+    "triangulos": 3752,
+    "ventanas": 0,
+    "iluminadas": 0,
+    "cota_maxima_m": 7.13
+  }
+]

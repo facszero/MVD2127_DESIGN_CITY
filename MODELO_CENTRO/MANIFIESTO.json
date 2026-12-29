@@ -1,0 +1,932 @@
+[
+  {
+    "ruta": "ABRIR_CENTRO.html",
+    "bytes": 64058050,
+    "sha256": "7a0a5f92f40a7e644f01bc21c5da853c4fd1be761b88bcc95467d346f290e0a0"
+  },
+  {
+    "ruta": "FUENTES.txt",
+    "bytes": 5052,
+    "sha256": "e4567d6fa7f059535236303bb60a8f7ff02ab5cb7c42c6f9f4d4be4530d3a65e"
+  },
+  {
+    "ruta": "LEEME.txt",
+    "bytes": 2861,
+    "sha256": "f7d8bc499081f94a7f1e7681c17e1439e01c88b6740dd9c997cdb1933eb7778d"
+  },
+  {
+    "ruta": "PROMPT_MAESTRO.md",
+    "bytes": 9315,
+    "sha256": "eecae740eb3d89ac5a87b0ef83eb3d80203dbffdd930ee643a22bfe5f2c5e614"
+  },
+  {
+    "ruta": "README.md",
+    "bytes": 20973,
+    "sha256": "b2f96f3f0d05604552a883da2193082ae3c7dce60136d0f5f3f53df8d0aaa8a6"
+  },
+  {
+    "ruta": "THREE-LICENSE.txt",
+    "bytes": 1081,
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  },
+  {
+    "ruta": "base_urbana/FUENTES.txt",
+    "bytes": 5052,
+    "sha256": "e4567d6fa7f059535236303bb60a8f7ff02ab5cb7c42c6f9f4d4be4530d3a65e"
+  },
+  {
+    "ruta": "base_urbana/Montevideo_2127_Centro.blend",
+    "bytes": 15362964,
+    "sha256": "f7dbe09586128f629c394895dc3249eee7bba60336a4afd24098a860d88f355c"
+  },
+  {
+    "ruta": "base_urbana/NOTAS_HISTORICAS_ETAPA_4.txt",
+    "bytes": 9145,
+    "sha256": "382d1c7f048be40ac0a2f140b92d4de14ab204457a4d2f92aed92a7bdafa53af"
+  },
+  {
+    "ruta": "base_urbana/THREE-LICENSE.txt",
+    "bytes": 1081,
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  },
+  {
+    "ruta": "base_urbana/alturas_20.csv",
+    "bytes": 1757,
+    "sha256": "ba72dd52e524974a1ffb8918b06a5746c35e97028b70f1ae9305611319f03f72"
+  },
+  {
+    "ruta": "base_urbana/alturas_20_etapa4.csv",
+    "bytes": 3658,
+    "sha256": "2bfe5327d29c2dc7d2eb31d370db4f9f6cc0ff233cd6ce128c492df6c539afb8"
+  },
+  {
+    "ruta": "base_urbana/anchos.csv",
+    "bytes": 2686,
+    "sha256": "0eea8ab4e6d5265381afda71db462121b9b21eb097271b98a2a57167aeadcdad"
+  },
+  {
+    "ruta": "base_urbana/anchos.json",
+    "bytes": 9103,
+    "sha256": "9d22fe28699be86594f1a7c87397c28ac7d35fb7a194adfaae281f332b3e3836"
+  },
+  {
+    "ruta": "base_urbana/archivos_3D.csv",
+    "bytes": 2746,
+    "sha256": "fe28ca55244e68585440848128ddd43189c3258c3d14730c41553877980c525a"
+  },
+  {
+    "ruta": "base_urbana/avenida.json",
+    "bytes": 118337,
+    "sha256": "b632d7d0a1d9659532515e4aefaafef557004cb2ef4f3a8f865c2b9611d13347"
+  },
+  {
+    "ruta": "base_urbana/camaras.json",
+    "bytes": 6083,
+    "sha256": "d0bc72cf4f46618778a1cc57b17fa92f73896d4784f571ca6cb1b0e6d4cff556"
+  },
+  {
+    "ruta": "base_urbana/centro.json",
+    "bytes": 3004886,
+    "sha256": "1c52bae76dce830904b329973d2eb67d889047d876f501a19de1f65054bb6689"
+  },
+  {
+    "ruta": "base_urbana/centro_fondo.glb",
+    "bytes": 1617068,
+    "sha256": "d167f1d944bc69e55f56eac677fd9a0dc1fa42285e2ca94415422ed793cefc38"
+  },
+  {
+    "ruta": "base_urbana/centro_terreno_calles.glb",
+    "bytes": 1909000,
+    "sha256": "fb3809d366d9c6fa704dae97c2bb4e92a3e23c14d5c10d999f9400a7afd1c165"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaA.glb",
+    "bytes": 19882108,
+    "sha256": "596e5f1064d92c09cc944f891e118b41c0177d0e726960a787dcd8dcb13b422d"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaA_LOD1.glb",
+    "bytes": 9459972,
+    "sha256": "23a123f99ef2532aab5baae77b0f666f6521802c630a7c97b58c4152c7eeb0c4"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaA_LOD2.glb",
+    "bytes": 530348,
+    "sha256": "ed0ccd4a15b2bf3ba1753f32fa7ce1e92155fa42aac0e5d890054fe2906ffbf5"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaB.glb",
+    "bytes": 4095728,
+    "sha256": "0fff6fc8fc2dd0072f002755f68194710eba6b3ae627dd19d08b7555096d18f5"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaB_LOD1.glb",
+    "bytes": 1426120,
+    "sha256": "70c9fabd6cebcd3276477681ba47677bd0b62f89b297895489a45e524a931832"
+  },
+  {
+    "ruta": "base_urbana/centro_zonaC.glb",
+    "bytes": 9582540,
+    "sha256": "9d09974a1be9158134a0f5df6ead72aeed3f3f0a00105dd98b987f455eb992da"
+  },
+  {
+    "ruta": "base_urbana/colisiones.json",
+    "bytes": 1017515,
+    "sha256": "b7efea360a4c5f524c83fa5d968f25c0865615880a49e15171ca038b3a1a38a9"
+  },
+  {
+    "ruta": "base_urbana/contexto_OSM.json",
+    "bytes": 197416,
+    "sha256": "0ce1cf175c2665e9d2b1cc03fd12af6b03d3c2711e76209d05cde9a8a6f6e4c5"
+  },
+  {
+    "ruta": "base_urbana/control_frentes.csv",
+    "bytes": 887,
+    "sha256": "d2f2650c122254572612ef0161a27d5369e3f894478fccf5c578eaaee3efd743"
+  },
+  {
+    "ruta": "base_urbana/control_ortofoto.csv",
+    "bytes": 2914,
+    "sha256": "4fa5c24a594978ce6ee26bbe00ae2e5327a99d4fd7e7735e4e396aeb313c7d2d"
+  },
+  {
+    "ruta": "base_urbana/despeje.csv",
+    "bytes": 37260,
+    "sha256": "7690f4e8a70708587c4863cc6013c52e15f045a40931f40b79db7cdacc894c6c"
+  },
+  {
+    "ruta": "base_urbana/ejes.geojson",
+    "bytes": 314283,
+    "sha256": "b51e0a6776b8e18d601b50abef7fc8e59fcf1780f1c521abd3e1bb890d356c89"
+  },
+  {
+    "ruta": "base_urbana/espacios.json",
+    "bytes": 2419,
+    "sha256": "487d881366c9707db60760a048d867d6fdfaec15cc777a31b69f038d9c6255d0"
+  },
+  {
+    "ruta": "base_urbana/fichas.json",
+    "bytes": 8653,
+    "sha256": "9cca2e44df37ad9374af35c03bfcfbfc1fe80d3affaad73aca30e7ee39546694"
+  },
+  {
+    "ruta": "base_urbana/fichas_BC.json",
+    "bytes": 2677139,
+    "sha256": "70d64c6a9448847f25367121bf83aa599c1da0ec93d9ee99d8251a2f55b42f4a"
+  },
+  {
+    "ruta": "base_urbana/fondo.json",
+    "bytes": 3407,
+    "sha256": "81f347500e9c4143df5d59d18c00bbce390c2064ad891aa6465c6f31a91c8106"
+  },
+  {
+    "ruta": "base_urbana/huellas.geojson",
+    "bytes": 2926573,
+    "sha256": "7838d7ecb65b0d81afa128ac3ecac694a0b843af7235c972fd0ae72b21c56470"
+  },
+  {
+    "ruta": "base_urbana/iconos/anexo_de_la_torre_ejecutiva.glb",
+    "bytes": 98528,
+    "sha256": "3a6c20663458fa2504fa8cf0770cb8f10bc83f203a9db48f08f7e196396793d6"
+  },
+  {
+    "ruta": "base_urbana/iconos/antiguo_banco_de_londres.glb",
+    "bytes": 21620,
+    "sha256": "56e34e98e320e5d8607346e070b287374c16ace1cf1dd653cfb532e6fcdb55d1"
+  },
+  {
+    "ruta": "base_urbana/iconos/antiguo_cine_trocadero.glb",
+    "bytes": 59532,
+    "sha256": "d16a285eaf7a1650ba51188e06af76dab8fa5694efabf2948ca42fab99b7bb9a"
+  },
+  {
+    "ruta": "base_urbana/iconos/artigas_y_accesos_al_mausoleo.glb",
+    "bytes": 313136,
+    "sha256": "501fb958ced3a0d6b05bbfe23ea0320327a1a5e325f7107b7ded1f727523207e"
+  },
+  {
+    "ruta": "base_urbana/iconos/ateneo_de_montevideo.glb",
+    "bytes": 309440,
+    "sha256": "ddbe0ee792d2979db2ac902633fa1b53b3851133c9d2abe68a6042e44cb1d09b"
+  },
+  {
+    "ruta": "base_urbana/iconos/auditorio_nelly_goitino.glb",
+    "bytes": 36112,
+    "sha256": "3a7ac33b4c08ca7a18edd0a47a5259911c696caac7a945659e9aa12a32869d10"
+  },
+  {
+    "ruta": "base_urbana/iconos/cafe_montevideo.glb",
+    "bytes": 323200,
+    "sha256": "26c579b5fbbaab35b3d4f1105d2274bba384cf36dcbe12a26d21f6b9ceafa132"
+  },
+  {
+    "ruta": "base_urbana/iconos/centro_de_fotografia.glb",
+    "bytes": 64016,
+    "sha256": "27921e5953eafab1ee8455055f26d4aae470a0af569578170d79696b78be3cc8"
+  },
+  {
+    "ruta": "base_urbana/iconos/cerro_y_fortaleza.glb",
+    "bytes": 128316,
+    "sha256": "7b5d4d66ce6baa683aace34637ae1d053f0d774e41c491ed58ac3b4f321c81fb"
+  },
+  {
+    "ruta": "base_urbana/iconos/club_espanol.glb",
+    "bytes": 86860,
+    "sha256": "242daf11c01510bc9ec6bf413abc39006433368fcac5aad1d7fd0f23b93dde5f"
+  },
+  {
+    "ruta": "base_urbana/iconos/diario_el_dia.glb",
+    "bytes": 326148,
+    "sha256": "22966f7b64a2aac7c458fb92d2216236161469c796a65d05f3f74e0e16591a8f"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_araujo.glb",
+    "bytes": 190596,
+    "sha256": "46c45966de09f796a32e9a7b6d3c698fbe82be89674d4db95a59296369fca562"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_ciudadela.glb",
+    "bytes": 319372,
+    "sha256": "d13a367ba28bc087d453bfef7ac89eaf931eddca313272b284b7b88040d888ba"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_de_oficinas.glb",
+    "bytes": 119152,
+    "sha256": "8c91b187edf2df05c0a29b6a2c80004a5172cc43a433dffd4730e7f679d363de"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_la_torre.glb",
+    "bytes": 115480,
+    "sha256": "5169feaabcc1380e7596b9896bc55b55d164793091f997082a160367b59e5a11"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_rex_sala_zitarrosa.glb",
+    "bytes": 362836,
+    "sha256": "654f3fea4387b544449b8f555ec4c82bea026942be13b1507006b1c269f30ad2"
+  },
+  {
+    "ruta": "base_urbana/iconos/edificio_tapie.glb",
+    "bytes": 258476,
+    "sha256": "fcfa8d82957c8484290c19b20237da131915f6966bb5ff74c0408e6a2e7c67ff"
+  },
+  {
+    "ruta": "base_urbana/iconos/ex_cine_colonial_y_hotel_rex.glb",
+    "bytes": 98340,
+    "sha256": "785579fc4683f828e83129fcbd1858ed7e89307dc265db7da6a8798e98430166"
+  },
+  {
+    "ruta": "base_urbana/iconos/explanada_y_david.glb",
+    "bytes": 121496,
+    "sha256": "5e8cdc191bf630225699725560d16fc5377efb199ea46d4a9167d8b932a283bc"
+  },
+  {
+    "ruta": "base_urbana/iconos/fuente_de_los_candados.glb",
+    "bytes": 113932,
+    "sha256": "bf5ecf7b98602632b6f84dbef62ba7dc532de80efbfae6d489c35b16bd6fd2af"
+  },
+  {
+    "ruta": "base_urbana/iconos/galeria_caubarrere.glb",
+    "bytes": 61236,
+    "sha256": "9aa0d76f229c50b569285efbbce83869fb2deb4245592c746f9f5048f363eece"
+  },
+  {
+    "ruta": "base_urbana/iconos/jockey_club.glb",
+    "bytes": 296856,
+    "sha256": "c40518a366164202b7241fb46c7bc9b760871aaf61d9173207f62c27f44c146f"
+  },
+  {
+    "ruta": "base_urbana/iconos/la_americana.glb",
+    "bytes": 224312,
+    "sha256": "1baa9c207cb5f88d46d1daafc153409f45b4e50e2df3ea11b930d61756fd3bf4"
+  },
+  {
+    "ruta": "base_urbana/iconos/london_paris.glb",
+    "bytes": 225512,
+    "sha256": "9d3de369634f46ddc9d3e047f1ff993813691635ce749a4bc325238292e45abf"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_brasil.glb",
+    "bytes": 77884,
+    "sha256": "8a2eeeaaa674cc60d36705574fc2ee4d613e7d5b4140404c8ebecf562954e1e2"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_chiarino.glb",
+    "bytes": 312508,
+    "sha256": "8eacc04ddfb2b02186aed4be929fa08751f1a1b0b2e955466603db8491194bdb"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_diaz.glb",
+    "bytes": 207704,
+    "sha256": "86575029386d490f2bb924ef1ebfd0f0accf04847e27bf0078cb95997c4670a1"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_estevez.glb",
+    "bytes": 174648,
+    "sha256": "6659377af305971f0f9f6b9cfffd3f56130d52b8f19d581b975170184355406f"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_heber_museo_del_gaucho.glb",
+    "bytes": 232736,
+    "sha256": "c3da395edda2258a1fd7620352cc341708c5ffda8b7187017d60568e1593ba40"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_lapido.glb",
+    "bytes": 377008,
+    "sha256": "a340c1f8280e9f39094f883b015b2b045ca014658a847c86bc24d60d5aae0280"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_legislativo.glb",
+    "bytes": 199240,
+    "sha256": "f867fd42f004aa85e0ac29ede11ef094e99d2996ec2ab0d223e2402c13998efc"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_montero.glb",
+    "bytes": 284140,
+    "sha256": "09c9464691ea6f77e328eb4785c6d7689e966b4f2884e0a2cdf8d2e77977b110"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_municipal.glb",
+    "bytes": 725992,
+    "sha256": "b211ea227845e1a12703dd75383030902225717e2455647963e1665b6bab8ffa"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_new_york.glb",
+    "bytes": 43464,
+    "sha256": "2a07d2b69990b918bb0bb209da1a46b840382dceb53e95ca5ff974254e15310b"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_piria.glb",
+    "bytes": 221088,
+    "sha256": "f35d8d2665502b3d18406c0c3e5ac82be4754a2e88ff74c3815325d8bced927f"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_rinaldi.glb",
+    "bytes": 221708,
+    "sha256": "ec666667a2640f83f96547aa580e7cc56fb5997f1fc87e4dcce01b0a6ec209a7"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_salvo.glb",
+    "bytes": 1768212,
+    "sha256": "de1251fe2a4afff5dff713db2ee27f4eca927a4f95adc37f26e3c1f3370ccea7"
+  },
+  {
+    "ruta": "base_urbana/iconos/palacio_santos.glb",
+    "bytes": 274320,
+    "sha256": "d91d6666e599e6227a9ff0293064e04f8c16a468d97b075495373f905ff45aeb"
+  },
+  {
+    "ruta": "base_urbana/iconos/plaza_cagancha_y_columna_de_la_paz.glb",
+    "bytes": 336396,
+    "sha256": "ba2c3d8bdc4b0b07125608110142bc07ef15af3b5dc6f43b7993421975118005"
+  },
+  {
+    "ruta": "base_urbana/iconos/plaza_fabini_y_el_entrevero.glb",
+    "bytes": 582112,
+    "sha256": "1693d90364b5884f8509a5e672d32f0887b0dbc0aa53ff553bb0d53192139962"
+  },
+  {
+    "ruta": "base_urbana/iconos/puerta_de_la_ciudadela.glb",
+    "bytes": 101332,
+    "sha256": "2ec85bbb9412ffb2657efc83cb20432e31f61c9133129bbe75fcb6b675806e53"
+  },
+  {
+    "ruta": "base_urbana/iconos/radisson_victoria_plaza.glb",
+    "bytes": 257240,
+    "sha256": "3180fe5cc5cad05b1884257f2ac2f2c2c0af94ca0147a8b21f5a9de2e093e8ce"
+  },
+  {
+    "ruta": "base_urbana/iconos/teatro_solis.glb",
+    "bytes": 427808,
+    "sha256": "0afefdea9cdb2e134f0722bfd3855e4ee8fc611e0bdad86153365f9efef90095"
+  },
+  {
+    "ruta": "base_urbana/iconos/torre_de_antel.glb",
+    "bytes": 60528,
+    "sha256": "52e3589bd8785bfc8fe19b9dc58940d7fc951e9768ae67684fd86220384c204b"
+  },
+  {
+    "ruta": "base_urbana/iconos/torre_ejecutiva.glb",
+    "bytes": 265592,
+    "sha256": "2b513081f056c8638ce3f6d6ea3a94aef0e66f09abe7076f5dc26e2a65bf1017"
+  },
+  {
+    "ruta": "base_urbana/iconos/torre_el_gaucho.glb",
+    "bytes": 327224,
+    "sha256": "31fc097cc4d1ca1eaa76a1140545bf6825d05951f8235328963cee6e8dd2e07c"
+  },
+  {
+    "ruta": "base_urbana/iconos/torre_libertad.glb",
+    "bytes": 162480,
+    "sha256": "b6d81559e557e69cb64f636ea99ad5ad426b51e013f88c7a3bf49649a7d7da56"
+  },
+  {
+    "ruta": "base_urbana/iconos/victoria_plaza_norte.glb",
+    "bytes": 255200,
+    "sha256": "049184f7c820b87566b4b81c1e6dc36d5440496e1b36f816ad5f71b2f1f8ccbc"
+  },
+  {
+    "ruta": "base_urbana/iconos.csv",
+    "bytes": 7006,
+    "sha256": "62061f3482cac09e863765a5f697e8a0ce49f939511d3246dc332454ca2874c7"
+  },
+  {
+    "ruta": "base_urbana/ortofoto.jgw",
+    "bytes": 34,
+    "sha256": "10a0a43e8daf8af70fbf0a4da280245b3bfe219f5cb1bb59cd85ad25e198ed1b"
+  },
+  {
+    "ruta": "base_urbana/ortofoto.jpg",
+    "bytes": 4232274,
+    "sha256": "2f1034fedd577045fbf7ae32777d58aa248994f6550fe4b2aa70c27a79574a8a"
+  },
+  {
+    "ruta": "base_urbana/ortofoto.jpg.aux.xml",
+    "bytes": 1525,
+    "sha256": "3e8ded4df66c192b70c2440c8a47e9297ec22acd885c486e6d1df5e57041ff88"
+  },
+  {
+    "ruta": "base_urbana/ortofoto.prj",
+    "bytes": 605,
+    "sha256": "701d865966ce79610d6ba9070c77a496ff1609d367b13a0436877cd48ded83ba"
+  },
+  {
+    "ruta": "base_urbana/perfil.csv",
+    "bytes": 11164,
+    "sha256": "c49d034e893a0d36bf0d77abb9945eb8c71094521de4ba3ec233c891414aa440"
+  },
+  {
+    "ruta": "base_urbana/plaza.json",
+    "bytes": 6119,
+    "sha256": "1caf2cc17d2def7a228676adf0710cca4ae43c7ed19033702799df8b00a3924f"
+  },
+  {
+    "ruta": "base_urbana/recorrido.json",
+    "bytes": 23116,
+    "sha256": "71997ea2066247c8efde01430d320ef3f01890f5b60fa99f4419bd6d56b2a5f8"
+  },
+  {
+    "ruta": "base_urbana/secciones.geojson",
+    "bytes": 10300,
+    "sha256": "ca7e96220af538d7392de9f1865d2e2df4e8e5e45108e50af9607e8869c95a05"
+  },
+  {
+    "ruta": "base_urbana/texturas/color.png",
+    "bytes": 2319600,
+    "sha256": "2ea3ab7a46e95bd00887758d5d8823e9c29f5e31d0a9484ec4aca49927c24d7f"
+  },
+  {
+    "ruta": "base_urbana/texturas/color.webp",
+    "bytes": 592542,
+    "sha256": "c244844def41a735a62539c08c25ec968a034addf3af223e110f7bf03a678a95"
+  },
+  {
+    "ruta": "base_urbana/texturas/emision.png",
+    "bytes": 89512,
+    "sha256": "b84a70217683728dbff86f4d361711adccb88efade874160d21606c340604f26"
+  },
+  {
+    "ruta": "base_urbana/texturas/emision.webp",
+    "bytes": 94374,
+    "sha256": "603ad570ff6b88ffee79da3b8d6b87df5ffe898bfbf5fce3c79273f0cb178265"
+  },
+  {
+    "ruta": "base_urbana/texturas/metal_rugosidad.png",
+    "bytes": 46724,
+    "sha256": "3a442297cceadc337dab8d65e1b469b70e20f3d6961f480546526c8ecb0c8488"
+  },
+  {
+    "ruta": "base_urbana/texturas/metal_rugosidad.webp",
+    "bytes": 72288,
+    "sha256": "bce452755c5bd27ea7fc1c549e7904fa7e7e3a36b4eae540870707644f007caa"
+  },
+  {
+    "ruta": "base_urbana/texturas/normal.png",
+    "bytes": 1957486,
+    "sha256": "cd515f6b198ddf9bcaaa109de604a89dd245e3f4d0e6ab05604989ada9a7be56"
+  },
+  {
+    "ruta": "base_urbana/texturas/normal.webp",
+    "bytes": 275514,
+    "sha256": "3c339015989eb81499e0b5491056c1f2161ab04e49ac7ad911b902cbd58a043b"
+  },
+  {
+    "ruta": "centro_terreno_calles.glb",
+    "bytes": 1909000,
+    "sha256": "fb3809d366d9c6fa704dae97c2bb4e92a3e23c14d5c10d999f9400a7afd1c165"
+  },
+  {
+    "ruta": "dist/index.html",
+    "bytes": 20571569,
+    "sha256": "9f7ed76969b44f36ec9cb213ef58f76162b2193cc4644a86b70db44b93c5fce0"
+  },
+  {
+    "ruta": "dist/modelos/abedul.glb",
+    "bytes": 2554732,
+    "sha256": "fe197f894f1df4a766ee5e166648f51cd922ed8fad7258b2d6b88b24db1e0016"
+  },
+  {
+    "ruta": "dist/modelos/aerotaxi.glb",
+    "bytes": 1633640,
+    "sha256": "df86969bbb91fa39fffccb0288292a2515d3ac819ffcb98a4e87989c997ed557"
+  },
+  {
+    "ruta": "dist/modelos/carguero.glb",
+    "bytes": 1757692,
+    "sha256": "6ee8e39028278a28b22ea27b57f03782243dd5ecbd28d22220d1c7717338f074"
+  },
+  {
+    "ruta": "dist/modelos/centinela.glb",
+    "bytes": 1425200,
+    "sha256": "62def9f5fdc26e24ef4ae1412259823d235d5c6f03cfc8fc55560f947191933e"
+  },
+  {
+    "ruta": "dist/modelos/cohete.glb",
+    "bytes": 1717368,
+    "sha256": "bcc735554e82edda2b7043f1aa35a35a3f9966c77eb8b038f9412acf3c2795f6"
+  },
+  {
+    "ruta": "dist/modelos/colossus.glb",
+    "bytes": 1864004,
+    "sha256": "8a35b126da97841cd1f923c1a380ce0461df281386dd2092f50731eb6758cc41"
+  },
+  {
+    "ruta": "dist/modelos/cy7x.glb",
+    "bytes": 1735048,
+    "sha256": "62f87128800745ff5c7691ded60f6817f325417003e0a8434ee2000c29673e47"
+  },
+  {
+    "ruta": "dist/modelos/deportivo.glb",
+    "bytes": 1016484,
+    "sha256": "920cd9943164b8b9f574454f93301f284e4780ddc9d18ead496a24af79b8fd96"
+  },
+  {
+    "ruta": "dist/modelos/desert.glb",
+    "bytes": 1801932,
+    "sha256": "05d0c327d83890f682fec0b906ac7145ee30ed1484eded938e9f31180c7595e5"
+  },
+  {
+    "ruta": "dist/modelos/inventor.glb",
+    "bytes": 2289392,
+    "sha256": "265b9c44bee3f3993ef540aa6cac9294592fbbae2cbe825197c48438daaf38ff"
+  },
+  {
+    "ruta": "dist/modelos/ironclad.glb",
+    "bytes": 2400256,
+    "sha256": "76f8999a9d8a7b1bc1f6a16852753fb25a672bf20f16f0b725e096e63d06630a"
+  },
+  {
+    "ruta": "dist/modelos/n7.glb",
+    "bytes": 1205940,
+    "sha256": "d2b2d2c8c7782ef6c1ea78296996e0aecb9ddab27a3cbe8882b241d222ecdfa8"
+  },
+  {
+    "ruta": "dist/modelos/neon.glb",
+    "bytes": 2038000,
+    "sha256": "f960b5e258e89445d32954ea305640e295ec91c86f68fbec05660dc11a5f5d6e"
+  },
+  {
+    "ruta": "dist/modelos/omnibus.glb",
+    "bytes": 1818044,
+    "sha256": "1aed4cabc7e6544bf91c61baeb016bdf0fbff17d96d55a49a926f4ec601d0561"
+  },
+  {
+    "ruta": "dist/modelos/pino.glb",
+    "bytes": 2278464,
+    "sha256": "ce20fc80277ac4f9ed63dabca8cc752d93a499582a690f72f23e8821f94f53e5"
+  },
+  {
+    "ruta": "dist/modelos/shadow.glb",
+    "bytes": 1696492,
+    "sha256": "67ed5bb2a60b8b79cf41f17e2ef34dfdb81302ad9644081e1760621170b819f6"
+  },
+  {
+    "ruta": "dist/modelos/sombrero.glb",
+    "bytes": 2058920,
+    "sha256": "ab8c8f01e8b3259b5a81677c7793a0e3602a662679869d196a473803d79dafa7"
+  },
+  {
+    "ruta": "dist/modelos/viajera.glb",
+    "bytes": 1322824,
+    "sha256": "e1d7db33eb6e5c5cbc9cb20fcdc224d9b3e2823429fb7ab9380610e87019b297"
+  },
+  {
+    "ruta": "documentacion/CIERRE.md",
+    "bytes": 4885,
+    "sha256": "19a400ecc90c4986191f02a6a211b81259c860cb66761ca077ee7b5e9aeec3dd"
+  },
+  {
+    "ruta": "documentacion/INTEGRACION.md",
+    "bytes": 8518,
+    "sha256": "9b00ddcfbe619b453b1cde6da964013d03208139e81b010b8e09604614c63ef3"
+  },
+  {
+    "ruta": "documentacion/PROMPT_ORIGINAL.md",
+    "bytes": 14167,
+    "sha256": "1a5c33ddf49be155096235a14ceb1f0105ebc4bc38572a604bfb98e75d7c2fef"
+  },
+  {
+    "ruta": "documentacion/PRUEBAS.txt",
+    "bytes": 2350,
+    "sha256": "1caaaf5cc623654e4f8f7906a4abb6482a31302385c13af729ed0eb85cdfc7fe"
+  },
+  {
+    "ruta": "fuente_visor/LEEME.txt",
+    "bytes": 667,
+    "sha256": "959d31f521b686f5090dc95809aeafeb1bef65374247516b23bf50cf46f8dd2c"
+  },
+  {
+    "ruta": "fuente_visor/ambiente.js",
+    "bytes": 1997,
+    "sha256": "66bf691c05c5c69748f0bd873e54b608642811e1a480e95124a7533dbc0c7386"
+  },
+  {
+    "ruta": "fuente_visor/appF.js",
+    "bytes": 58556,
+    "sha256": "a4bc48a0abf53e3267365343004ba887d71ab520e20bf94c4461ce33eb7c6b98"
+  },
+  {
+    "ruta": "fuente_visor/arboles.json",
+    "bytes": 988,
+    "sha256": "487ee56e3bff389c722fc6887920a5055cda23a6c43b1f4e11f0881a94bffe7a"
+  },
+  {
+    "ruta": "fuente_visor/arte.js",
+    "bytes": 4924,
+    "sha256": "b16820a8ab91909b6171e66fcfa3b8daa627373d5f05b72e633025520009f33d"
+  },
+  {
+    "ruta": "fuente_visor/atmosfera.js",
+    "bytes": 6635,
+    "sha256": "f0e79f2ee449e2528ca44bcc41cec6aab06389292764d212dacd4bfa53e943c0"
+  },
+  {
+    "ruta": "fuente_visor/barrios.js",
+    "bytes": 4174,
+    "sha256": "b21946e1d8f39bcdec6ee76d20ad354c327fab0f6a24e92f38d9120b3518885f"
+  },
+  {
+    "ruta": "fuente_visor/bundleF.js",
+    "bytes": 810936,
+    "sha256": "eb13c3fb293392cb2704acfeb07ab1993692b7fe00e5aea0b5d837128dfda95d"
+  },
+  {
+    "ruta": "fuente_visor/centro.js",
+    "bytes": 4320,
+    "sha256": "3aad568bcbee720fe425b172100d111ca2150833c3364bae507a2ea4ef34007d"
+  },
+  {
+    "ruta": "fuente_visor/check-barrios.mjs",
+    "bytes": 3192,
+    "sha256": "0b7875304da6eb620476295c315b43a1f4de2edae4bddcb2bf6c4148796b00ed"
+  },
+  {
+    "ruta": "fuente_visor/check-clima.mjs",
+    "bytes": 3358,
+    "sha256": "070eb24f25cdbd976be059815fbee84251daf5a530a9eaa3030c69f363631e9b"
+  },
+  {
+    "ruta": "fuente_visor/check-cordones.mjs",
+    "bytes": 3408,
+    "sha256": "6b832eb0497efaf0e8efb43eab0f453f69c1b80aed8891e281c3cc253ad71a0a"
+  },
+  {
+    "ruta": "fuente_visor/check-libertador.mjs",
+    "bytes": 2361,
+    "sha256": "f1dc1b27872509b572af7fbb5c76200536dddc434296d51e26f1831b3f09b776"
+  },
+  {
+    "ruta": "fuente_visor/check-modelos.mjs",
+    "bytes": 4760,
+    "sha256": "f99ee15a7049ca0916721d0886af3d050f06b310d52807707de7379677146bee"
+  },
+  {
+    "ruta": "fuente_visor/check-transito.mjs",
+    "bytes": 1117,
+    "sha256": "df9d2d608d7af04d77ddd5d722585be11eed8c561a1bc3b4bf6c87ed47b966a7"
+  },
+  {
+    "ruta": "fuente_visor/check-veredas.mjs",
+    "bytes": 4563,
+    "sha256": "c66e20e9d615677335a78d2e95e0b440bb8922bf93a35180e10cfb5ab473bf0a"
+  },
+  {
+    "ruta": "fuente_visor/check.mjs",
+    "bytes": 4796,
+    "sha256": "f2258606e9fafb43f7ecbe5ded2c9065a33a1aeb30a8b177e32b41c2a4dfa972"
+  },
+  {
+    "ruta": "fuente_visor/ciudad.js",
+    "bytes": 14410,
+    "sha256": "c0b0adb9fa6751e2fe9a0cedc5e4580176b0dc91c57167919c7731cc46980327"
+  },
+  {
+    "ruta": "fuente_visor/clima.js",
+    "bytes": 3763,
+    "sha256": "f51d00e2c40d03108c2dc2e8e796d7ba759223f6444241591298de4b0d5f7c39"
+  },
+  {
+    "ruta": "fuente_visor/compilar.py",
+    "bytes": 908,
+    "sha256": "4db327de2308721fc16cd43fdfb71de4424e5f7e3044cf38214915a20888784a"
+  },
+  {
+    "ruta": "fuente_visor/cordones.js",
+    "bytes": 7845,
+    "sha256": "ace977dcc971e64c202c487824a0b89996b96ad8cb1bdfb19bac0e67d66ad28a"
+  },
+  {
+    "ruta": "fuente_visor/dsF.json",
+    "bytes": 2068835,
+    "sha256": "ab508c32773ba421be995c623ea73793b4bf004aae0a86c541f4d96a9024b7e4"
+  },
+  {
+    "ruta": "fuente_visor/esquinas.js",
+    "bytes": 12000,
+    "sha256": "894d9f7ddcbd32fc37bc2e1b7659b14052886808bd9bcb3d0291b7f9eae001c4"
+  },
+  {
+    "ruta": "fuente_visor/exportar-pista.mjs",
+    "bytes": 866,
+    "sha256": "a3cc699861fb9085bf8b9f197e5066cf2255d1623b6504dd36c078e4a1090a8c"
+  },
+  {
+    "ruta": "fuente_visor/futuro.js",
+    "bytes": 15471,
+    "sha256": "f7aacdc52d6650ae7d9541dae562e440ef23d13bdad8d8224bd42011fca0f733"
+  },
+  {
+    "ruta": "fuente_visor/infra.js",
+    "bytes": 8507,
+    "sha256": "97f1002913dafd78e11897bb8add19e80c21ae2cbbe78fd4507208db6b303927"
+  },
+  {
+    "ruta": "fuente_visor/libertador.js",
+    "bytes": 14235,
+    "sha256": "3910d84ef236ef01175fb838af3fcfee886dfd30bc3d2d852660c7fb515639d1"
+  },
+  {
+    "ruta": "fuente_visor/movimiento.js",
+    "bytes": 4454,
+    "sha256": "6f6e8280b4a97842db15e28c50488b7838e10f3a77656a888ffcc8d81ce25960"
+  },
+  {
+    "ruta": "fuente_visor/package-lock.json",
+    "bytes": 14182,
+    "sha256": "2453a12615566f908381240ccf5c3e210310c478a6bdef9dc14585b8a8dfec23"
+  },
+  {
+    "ruta": "fuente_visor/package.json",
+    "bytes": 77,
+    "sha256": "ca6979bea14258224b936c44bc7a38f87582b351b574b84b9110154de492a58a"
+  },
+  {
+    "ruta": "fuente_visor/panel-clima.js",
+    "bytes": 4395,
+    "sha256": "4fc63503ba0cf72cf4aa7d8f40b6b5b15b75db864ce51fc6b8a014f18a64b27e"
+  },
+  {
+    "ruta": "fuente_visor/paseos.js",
+    "bytes": 1615,
+    "sha256": "c789cb147e74d56e77f14efa99f07859448d2180e82b2239bd9dc677f3f128c8"
+  },
+  {
+    "ruta": "fuente_visor/paseos.json",
+    "bytes": 5440,
+    "sha256": "ab4911a53b65c6fa0fa74f4c2765c82ed2ea7d3b14d355c9926e0f3fd2e9a56e"
+  },
+  {
+    "ruta": "fuente_visor/presupuesto.js",
+    "bytes": 468,
+    "sha256": "fe751776786e1891ffa0ec49607f832f7f68610598bf03274970e5c5a091a8b1"
+  },
+  {
+    "ruta": "fuente_visor/prueba.js",
+    "bytes": 1735,
+    "sha256": "f61e588837dbe7390b0ef40fd2a5c47383c594ea35976293e1977972de508a5d"
+  },
+  {
+    "ruta": "fuente_visor/reparto.js",
+    "bytes": 10507,
+    "sha256": "d71a64e5b6195277febfa93d9b74e914557861e431a07a116eb057de5c8fdc7e"
+  },
+  {
+    "ruta": "fuente_visor/reservas.json",
+    "bytes": 3988,
+    "sha256": "842246b294bc9055ceff915b9ed3c185af3f9ad8a7a58f7acb53c340e81c409a"
+  },
+  {
+    "ruta": "fuente_visor/rig.py",
+    "bytes": 13415,
+    "sha256": "0d3217d27b41adeee957926686ec9df0a1ce35abd407dd47338a8302567d74c8"
+  },
+  {
+    "ruta": "fuente_visor/streamF.gz",
+    "bytes": 8206685,
+    "sha256": "beb13b2cb3e2097b34b998d611a8f0495eb449e6fd58657cf4611f4ca10713eb"
+  },
+  {
+    "ruta": "fuente_visor/torres.json",
+    "bytes": 834,
+    "sha256": "e975a72704990976211a543c1c6346baa5222d30a41eb14d7a4af37e62ca0a4e"
+  },
+  {
+    "ruta": "fuente_visor/tramos.json",
+    "bytes": 52289,
+    "sha256": "86e19d2360a8689dd4b8d198ab034dedc98dd5647a3bd70a25d482af567612d3"
+  },
+  {
+    "ruta": "fuente_visor/transito.js",
+    "bytes": 3408,
+    "sha256": "e26b7e440b68429d3399a94161d93e9dd4afb491961a7bf8aeeabe885f8b42ab"
+  },
+  {
+    "ruta": "fuente_visor/vidrieras.js",
+    "bytes": 13476,
+    "sha256": "894768bbf821b5166742ea54520f6e743c8bef9aaecd81d80f4172697dca9956"
+  },
+  {
+    "ruta": "fuente_visor/viewerF.html",
+    "bytes": 42962,
+    "sha256": "16188a098fb10cad7fc3097bf7397c9dadfffcb4166403c8febce821a0cd89b3"
+  },
+  {
+    "ruta": "herramientas/exportar_base.py",
+    "bytes": 3172,
+    "sha256": "e8770442e432a3703a7e7bab38e172c88eff8e7cb688d64f8fe35dd15e561dab"
+  },
+  {
+    "ruta": "herramientas/portatil.py",
+    "bytes": 1092,
+    "sha256": "52402b6b4387aa15bcedff6b7832fe7bf727cf2a602e12573fc60c0a70efcd3d"
+  },
+  {
+    "ruta": "herramientas/reconstruir.mjs",
+    "bytes": 1091,
+    "sha256": "d7b28a7506784432bc57abdbdaa1cbd01a7f2f3b04435060bd115aad2e231b07"
+  },
+  {
+    "ruta": "herramientas/verificar.py",
+    "bytes": 1212,
+    "sha256": "8ed0b3d1c8d589d807376a7e475288d94c1d6ac1d75c39cc036325387010a0ee"
+  },
+  {
+    "ruta": "iniciar.py",
+    "bytes": 638,
+    "sha256": "dc646764f0f93239e2465a01dd30747132508ccb87d9095a89a85f6409334221"
+  },
+  {
+    "ruta": "integracion/Centro_estatico.glb",
+    "bytes": 46661284,
+    "sha256": "f196e1ecfe925aef44997e425fa75d895c8e00b98cd91731440cf821afa14ad7"
+  },
+  {
+    "ruta": "integracion/centro.json",
+    "bytes": 257470,
+    "sha256": "f611f657f540ef02f10caf4e293c93e9cd3ffba876ee92569717ef99c1de9604"
+  },
+  {
+    "ruta": "integracion/centro.mjs",
+    "bytes": 240083,
+    "sha256": "9b7e8fcd6c490681332074a2ae2289c7d889e8ae0426efa41fc18ac3634cfa36"
+  },
+  {
+    "ruta": "integracion/verificar.mjs",
+    "bytes": 1643,
+    "sha256": "8ca5b6ac092b73801a7990089a4d4a5723c2696111ab54323e5e2e1d18fbc01e"
+  },
+  {
+    "ruta": "ortofoto.jpg",
+    "bytes": 4232274,
+    "sha256": "2f1034fedd577045fbf7ae32777d58aa248994f6550fe4b2aa70c27a79574a8a"
+  },
+  {
+    "ruta": "terceros/LICENCIA_esbuild.md",
+    "bytes": 1069,
+    "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+  },
+  {
+    "ruta": "terceros/three-0.180.0.tar.gz",
+    "bytes": 7696808,
+    "sha256": "3f4c2ab044d1133db474bfa62855fa0c92f84a2ca8075b96687bfc56343e9d4a"
+  },
+  {
+    "ruta": "texturas/color.webp",
+    "bytes": 592542,
+    "sha256": "c244844def41a735a62539c08c25ec968a034addf3af223e110f7bf03a678a95"
+  },
+  {
+    "ruta": "texturas/emision.webp",
+    "bytes": 94374,
+    "sha256": "603ad570ff6b88ffee79da3b8d6b87df5ffe898bfbf5fce3c79273f0cb178265"
+  },
+  {
+    "ruta": "texturas/metal_rugosidad.webp",
+    "bytes": 72288,
+    "sha256": "bce452755c5bd27ea7fc1c549e7904fa7e7e3a36b4eae540870707644f007caa"
+  },
+  {
+    "ruta": "texturas/normal.webp",
+    "bytes": 275514,
+    "sha256": "3c339015989eb81499e0b5491056c1f2161ab04e49ac7ad911b902cbd58a043b"
+  }
+]
