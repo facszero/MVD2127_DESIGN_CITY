@@ -1,0 +1,652 @@
+{
+  "corte": "2026-12-29",
+  "consulta_utm": [
+    570380,
+    6136000,
+    573160,
+    6138700
+  ],
+  "nota": "Nombres de trabajo. No se incluyen los originales. Los ZIP dinámicos pueden cambiar aunque no cambie su contenido espacial. En las capas urbanas el conteo es el de la selección. En los LAZ se cuentan las hojas completas.",
+  "archivos": {
+    "cv1/ide0.geojson": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "Índice de cobertura urbana",
+      "url": "https://catalogodatos.gub.uy/dataset/e5e7ef3d-569d-4a86-98bb-4b2b7a037d35/resource/070d8c17-4f1b-4503-bc05-da2b48b71827/download/ortoimagen_urbana_grilla.geojson",
+      "bytes": 3152272,
+      "sha256": "80d1852ea4e819a2c350c07908c86ab9f3d6683dc57d8d903b856bc8cead1b9c"
+    },
+    "cv1/ide1.geojson": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "Índice de cobertura urbana",
+      "url": "https://catalogodatos.gub.uy/dataset/e5e7ef3d-569d-4a86-98bb-4b2b7a037d35/resource/c3267e79-10b7-4c69-80be-060aa851dd10/download/mdt_urbana_grilla.geojson",
+      "bytes": 2375879,
+      "sha256": "3231b135288f628d2398edb5178af9821a3e9dd89cacbe361f4aeaa5c96bff91"
+    },
+    "cv1/ide2.geojson": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "Índice de cobertura urbana",
+      "url": "https://catalogodatos.gub.uy/es/dataset/e5e7ef3d-569d-4a86-98bb-4b2b7a037d35/resource/703d702b-d9f8-4db2-8db1-e57eef092179/download/mds_urbana_grilla.geojson",
+      "bytes": 2370373,
+      "sha256": "2e8f8e1c773ec73599e3d5deebebcfbfc63121a7eb8978223b323f0ba7692f1d"
+    },
+    "raw/11.zip": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "Grilla LAZ consultada",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Afa_sig_lidar2024_v4&version=1.1.0",
+      "bytes": 59436,
+      "registros": 870,
+      "sha256": "8a098ac65e2e42e1d57d5426493dbe3066343f85fc390319c683c048298c7742"
+    },
+    "raw/0.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-28",
+      "tipo": "Aceras · selección espacial",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_aceras&version=1.1.0",
+      "bytes": 39963046,
+      "registros": 154,
+      "sha256": "a0348fb0879e13d2d9eda002fe208338caf8c5beb677a3fcc3e6e4308d35f28b"
+    },
+    "raw/1.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-28",
+      "tipo": "Ejes · selección espacial",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_vias&version=1.1.0",
+      "bytes": 5687596,
+      "registros": 423,
+      "sha256": "8feffc21788f274043f208844e37b763d9cc4cc16cd537477a827ebaf16d4c2f"
+    },
+    "raw/2.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-28",
+      "tipo": "Inventario vial · selección espacial",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Avyt_v_sig_inventario_vial&version=1.1.0",
+      "bytes": 4613657,
+      "registros": 353,
+      "sha256": "47e9cafbfb40c6626b911381e9d8e807c1702d5e0cb67876aa24e5238ff37bfe"
+    },
+    "raw/3.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-28",
+      "tipo": "Manzanas materializadas · selección espacial",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_manzanas_materializadas&version=1.1.0",
+      "bytes": 7209908,
+      "registros": 136,
+      "sha256": "ae6ad6947a01e72d87174eec962c367a610f801d3eb4f269f28ccdcf6bc96dfd"
+    },
+    "raw/12.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-28",
+      "tipo": "Espacios públicos · selección espacial",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_espacios_publicos&version=1.1.0",
+      "bytes": 10288530,
+      "registros": 87,
+      "sha256": "ec472aad2d258220461af0698d38e1e51fc6e87f626788beff1608f7239e478c"
+    },
+    "cv1/arboles.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Árboles",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Assmm_v_sig_arboles&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 3575,
+      "registros": 39,
+      "sha256": "153a3518a9e93eeff4cc86d8aeaf49941869bc8682f2541a054082988fde6bb5"
+    },
+    "cv1/gpp.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "GPP CITIM",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=citim%3Av_citim_pat_gpp_apcvieja&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 150902,
+      "registros": 1658,
+      "sha256": "b3b53a97d1af5bcf63fbd83be27abd5247155739f6b46b2e5f5f9ace6d5b6b6b"
+    },
+    "cv1/mhn.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Bienes declarados",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Aot_v_pat_mhn_bienespatrimoniales&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 75408,
+      "registros": 126,
+      "sha256": "f04665aec58940213c8241f7d4f75f2c65b5e77e457d6547a7221803f1065df6"
+    },
+    "cv1/importantes.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Construcciones notables",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_construcciones_notables&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 100724,
+      "registros": 21,
+      "sha256": "af1e0180f2b0bb8229156187d81867fa07021520af53175d1838a7182ee2ddd1"
+    },
+    "cv1/monumentos.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Bienes puntuales",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Aot_v_pat_mhn_puntos&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 2276,
+      "registros": 8,
+      "sha256": "de5951174bed03240f1f66127bf06c59a95f7cd996a82161c6a5cd54cfa31b61"
+    },
+    "cv1/parcelas.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Parcelas",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_mdg_parcelas_citim&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 179332,
+      "registros": 1833,
+      "sha256": "3b9bfa54627b9f377b58b2f0ba0cd8bbfd96090428a769a90058e32a274116a2"
+    },
+    "cv1/siluetas.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Siluetas",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_siluetas_mvd&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 212693,
+      "registros": 1957,
+      "sha256": "9dac5645800840bb6d95f4a2b94d54187cda947041347d73af76b29f6f15cd1e"
+    },
+    "cv1/patrimonio.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Protección por sector",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Aot_v_pm_bienes_patrimoniales&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 183643,
+      "registros": 1879,
+      "sha256": "e02fcab67690a06b004f055bca0a60d3977fb74386db79789eb59de6cd97f904"
+    },
+    "cv1/peatonales.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Red peatonal",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_v_sig_vias_peatonales&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 54672,
+      "registros": 419,
+      "sha256": "247e1a0187ea32b0a9e0e07210643995b459c8ab4700a219cc34c54f90d4e94b"
+    },
+    "cv1/rocas.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Rocas rambla",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_RocasRambla&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 17097,
+      "registros": 5,
+      "sha256": "6f10d4c31867721ab7b451c60c637665f777395b34c3fdc32177ed1905f3eed6"
+    },
+    "cv1/aceraRambla.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Acera rambla",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-base%3Acb_AceraRambla&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 86958,
+      "registros": 1,
+      "sha256": "7dd016988a2314f408c778418d884d68173518c7a0f8c438669e41f5e08d0e9b"
+    },
+    "cv1/cautelas.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Cautelas",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Aot_v_pat_bienes_cautelados&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 13735,
+      "registros": 3,
+      "sha256": "9d86a53f9d9783044fdc4c1a084adf91f575612c6294e21b449b882ba1668049"
+    },
+    "cv1/foto21.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Índice fotos 2021",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Afa_foto2021&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 2379,
+      "registros": 16,
+      "sha256": "e0544bdc7718d68b57b804163018cc5b06605c36061cddafe58b20aeda67d3d5"
+    },
+    "cv1/foto24.zip": {
+      "origen": "IM",
+      "fecha": "consulta 2026-12-29",
+      "tipo": "Índice fotos 2024",
+      "url": "https://montevideo.gub.uy/app/geoserver/ows?format_options=charset%3AUTF-8&outputFormat=SHAPE-ZIP&request=GetFeature&service=WFS&typeName=mapstore-tematicas%3Afa_sig_fotos2024&version=1.1.0&bbox=570380,6136000,573160,6138700,EPSG:32721",
+      "bytes": 2468,
+      "registros": 16,
+      "sha256": "505cd3e2be31fe5dcee48c72ddf766fb8851e9c7aca7d900bec57dcc259b7a8c"
+    },
+    "raw/osm.pbf": {
+      "origen": "OSM",
+      "fecha": "2026-12-27T21:21:36Z",
+      "tipo": "Uruguay · ODbL 1.0 · corte local",
+      "url": "https://download.geofabrik.de/south-america/uruguay.html",
+      "bytes": 57107941,
+      "sha256": "956a92157861520a44c73d3fb4b83e6d8df7de25e1e036cc1096a1363edcb28b"
+    },
+    "cv1/K29D5P3.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/u9trhZ5aQlqOQeonkHDjOQ/content/LIDAR_MVD_2024_K-29-D-5-P-3.laz",
+      "bytes": 48685331,
+      "registros": 7451340,
+      "sha256": "be266317017b5c546188a67be702f3356feaceefca3c0b222d1b099832677c8e"
+    },
+    "cv1/K29D5P3.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D5P3_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 11560405,
+      "sha256": "82b8ec91f765783ba528866cbd96ffb5946ec1b74246e6961a6764dc67696565"
+    },
+    "cv1/K29D5P3.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D5P3_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "b76100f63672c66b1f8e86bdc75ef1fbb22236638340c7ffe5c3ef39526edc79"
+    },
+    "cv1/K29D5P3t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D5P3_MDT_Remesa_01_MVD.tif",
+      "bytes": 1047532,
+      "sha256": "8333c124f1157bb48f88827c78427c3b4343cfd19123e6d8bc57ccd3642d0b63"
+    },
+    "cv1/K29D5P6.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/QvRnQWNMQYKPHyvrfwctng/content/LIDAR_MVD_2024_K-29-D-5-P-6.laz",
+      "bytes": 62912050,
+      "registros": 9613435,
+      "sha256": "39c6499e9d8604e9f985de80dc42139fbc937e692b9abaf48079e49be2355552"
+    },
+    "cv1/K29D5P6.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D5P6_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 17744220,
+      "sha256": "e1d117b59d746bda441f0545b023cb9fa9b963bdca89188123db452e724c034a"
+    },
+    "cv1/K29D5P6.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D5P6_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "09525f7fe3bb35cf731171b8d20ff97b9bbf90fe76309e40ddf8d6308d3cc76c"
+    },
+    "cv1/K29D5P6t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D5P6_MDT_Remesa_01_MVD.tif",
+      "bytes": 1923484,
+      "sha256": "5af018cc1d74c8ed8d3afae7361330178cc877d21dd883bed34eb05a9d505189"
+    },
+    "cv1/K29D5P9.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/mjLhQGyWSGWhZujvtCz-Vw/content/LIDAR_MVD_2024_K-29-D-5-P-9.laz",
+      "bytes": 52542906,
+      "registros": 7794312,
+      "sha256": "9e8b1a2ab7643ab05ed7b557d1f1798d5adc940c90656460d63dff0d4f270370"
+    },
+    "cv1/K29D6O1.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/89sdtUSJTmKYH__uM_QMWg/content/LIDAR_MVD_2024_K-29-D-6-O-1.laz",
+      "bytes": 68252330,
+      "registros": 10006290,
+      "sha256": "003b7127850e75393cab48d2070e9a96f38468348d32d3db944af325e2401e13"
+    },
+    "cv1/K29D6O1.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O1_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 42456382,
+      "sha256": "0b778e11ef97c8c71de3ddd46d5b3f7c91c7ae53a577bbd65c2557d06c3d7b7c"
+    },
+    "cv1/K29D6O1.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O1_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "2ffa2f9e4e90a0aa841a974bf5116caea482244e88f59c8b7a8a236b03ce01a7"
+    },
+    "cv1/K29D6O1t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O1_MDT_Remesa_01_MVD.tif",
+      "bytes": 3842824,
+      "sha256": "3e5a993c1e7ba7a0eac7fc90adaf53fd6d355556dfa58bf2f50ce547c7d8a11a"
+    },
+    "cv1/K29D6O1s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O1_MDS_Remesa_01_MVD.tif",
+      "bytes": 308181188,
+      "sha256": "2fc905171c2fda84d2595e04af27ebec6a8db7fe5ea8512665e0ceb97c10bde5"
+    },
+    "cv1/K29D6O4.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/JxDPGYhPTEu-RWvaQcsQqg/content/LIDAR_MVD_2024_K-29-D-6-O-4.laz",
+      "bytes": 117979925,
+      "registros": 17395583,
+      "sha256": "cef69f083d41a1a1893c98002a878b1507dbd550ec2f973ad4ac2cb8ea2eaf0f"
+    },
+    "cv1/K29D6O4.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O4_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 61537652,
+      "sha256": "4a7267023f7a318a93f677fa5e0e559893fc352363cf44fa6402a8ba112d7b26"
+    },
+    "cv1/K29D6O4.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O4_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "915b35e6fb3c516d175671963209dd3694fb8d15c9cc87da32ea2f16dd2bc8aa"
+    },
+    "cv1/K29D6O4t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O4_MDT_Remesa_01_MVD.tif",
+      "bytes": 3847268,
+      "sha256": "3f0c8b13eed6d5e1df727fde675586351da93e0a889f549bcf3eaf0dd67e26da"
+    },
+    "cv1/K29D6O4s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O4_MDS_Remesa_01_MVD.tif",
+      "bytes": 308884112,
+      "sha256": "a1f2c0181acb11b9f7ec8846770b002aebe00986c0a5be2d2b7bb9e9f8d0959d"
+    },
+    "cv1/K29D6O7.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/yJT6Qti6QxGcV1il978Ckw/content/LIDAR_MVD_2024_K-29-D-6-O-7.laz",
+      "bytes": 52617461,
+      "registros": 7728123,
+      "sha256": "bd30d15c93c489c7efddbd5eef0ed48f834dae2a6d4b90dcf5c57723cc91cda6"
+    },
+    "cv1/K29D6O7.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O7_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 6724481,
+      "sha256": "b51ac0ca5130cbac1427b35ce6b22af637b8aa7f080566a4d4b98341d6f46653"
+    },
+    "cv1/K29D6O7.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O7_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "2077bff005b651ade4b630f4d2bf61516b7c55e211225fba3bb1cbf0af47b247"
+    },
+    "cv1/K29D6O7t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O7_MDT_Remesa_01_MVD.tif",
+      "bytes": 591164,
+      "sha256": "b14357573209a17fa67a1124f28add08dcd01eda5f3bdc93f66bed949a12c6d5"
+    },
+    "cv1/K29D6O8.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/LwU_vN8ESdmd44GmEap-6w/content/LIDAR_MVD_2024_K-29-D-6-O-8.laz",
+      "bytes": 52388588,
+      "registros": 7739984,
+      "sha256": "cd0d246c0a36b5e2986a713f3b777ac01c6496736f3a85e7f2637b177748ab2f"
+    },
+    "cv1/K29D6O8.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O8_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 4669553,
+      "sha256": "9f03d3a17dcbda89a8da776eb21eef2f4f034aaf2bbf7118a1a361718e10e307"
+    },
+    "cv1/K29D6O8.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O8_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "c964d8356ad87f59728d22c1fd877d0ad90873e4d84b26e2bd412b1c814ebad6"
+    },
+    "cv1/K29D6O8t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O8_MDT_Remesa_01_MVD.tif",
+      "bytes": 762588,
+      "sha256": "7c47f42e914105299b64a18fcf512019920c06e673e6a444883180e55cc1235a"
+    },
+    "cv1/K29D6O8s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O8_MDS_Remesa_01_MVD.tif",
+      "bytes": 55285600,
+      "sha256": "c6cc7bcc594741ad2f9953e282b0a5bd5c30f31a4510603bc3f669572c146d72"
+    },
+    "cv1/K29D6O9.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/Zg5fp0a3TeuoOM9KSiMwDQ/content/LIDAR_MVD_2024_K-29-D-6-O-9.laz",
+      "bytes": 56001777,
+      "registros": 8119162,
+      "sha256": "e6f158042772dac8e53676550cc503c9e32621da23bb21ad1c6205679b149856"
+    },
+    "cv1/K29D6O9.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O9_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 19860053,
+      "sha256": "3731fa3d1d8534b189e69920c44613fc50deec744dbf4bda2d9a2353cfb19489"
+    },
+    "cv1/K29D6O9.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O9_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "8a9676521f7f592484ad30986e4281342a3fe9fdd449ad1c26476e962250f1de"
+    },
+    "cv1/K29D6O9t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O9_MDT_Remesa_01_MVD.tif",
+      "bytes": 1945376,
+      "sha256": "c60cce591b2cca375f9de1f82080a451d8e025f2fcd4f192d3385fdacdef3c85"
+    },
+    "raw/O2.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/9atWJ3mfQ2KdHlAdsg4tsg/content/LIDAR_MVD_2024_K-29-D-6-O-2.laz",
+      "bytes": 92318173,
+      "registros": 13770058,
+      "sha256": "3be58117694d8f9682905fadfe9c9b3a3a7b8d6be77146486e7cb07d893f0e2f"
+    },
+    "raw/O2.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O2_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 62099583,
+      "sha256": "10bfbdd2e01e7c03c2c625c129089cba24e907c9e972d1ab0aa94a146606f141"
+    },
+    "raw/O2.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O2_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "8fc268ecb57666ce021aba8e05926ef158353ea66486fa0e2a49751cd0721fe6"
+    },
+    "raw/O2t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O2_MDT_Remesa_01_MVD.tif",
+      "bytes": 3855124,
+      "sha256": "e497fd68151495e0da507b3fcb7ae20ceaf998b091d4ac176b12b7d56191ae2c"
+    },
+    "raw/O2s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O2_MDS_Remesa_01_MVD.tif",
+      "bytes": 308954492,
+      "sha256": "70b6822307e070330225e580cbaef208ab38fb3026862f36f8528e3e5b9c0f55"
+    },
+    "raw/O3.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/Xzu531IcRs-L6gXrxJR47w/content/LIDAR_MVD_2024_K-29-D-6-O-3.laz",
+      "bytes": 137093425,
+      "registros": 19107179,
+      "sha256": "5941bfcc5a548fc2c6f01523c33164d21f2dc47d8d9429b0bf7bfd7c681d1b75"
+    },
+    "raw/O3.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O3_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 65644568,
+      "sha256": "57735c5d06d755e86f1cf51b969a346c90feb477b13122e57c416e8cb4bc5b87"
+    },
+    "raw/O3.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O3_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "d0d863a1be64f9cba75e249a0be96806624724bf8e368e3ea7f863f6d39f8278"
+    },
+    "raw/O3t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O3_MDT_Remesa_01_MVD.tif",
+      "bytes": 3855124,
+      "sha256": "329f1bba5ca5eda48ca7f9b64dc667f7c6647a23aff69f7542b3a76ec7d28f4f"
+    },
+    "raw/O3s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O3_MDS_Remesa_01_MVD.tif",
+      "bytes": 309024880,
+      "sha256": "122e1842ceb51d9587d16751124ade300ed1e2d6a74f024cc27dd8d6e00df9a6"
+    },
+    "raw/O5.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/6Q_g8cksRMCTdg8l3IyNSA/content/LIDAR_MVD_2024_K-29-D-6-O-5.laz",
+      "bytes": 118136562,
+      "registros": 16722486,
+      "sha256": "7e34dba01a7ee0f0381193123c7db9087f3d563d9d5e450e9d83dd84c5395666"
+    },
+    "raw/O5.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O5_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 62025703,
+      "sha256": "463ad18fa89c22a67426845f943ceae9f7e9b0eef3864cbce099420533f3f50f"
+    },
+    "raw/O5.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O5_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "76e801a11c20f8557057864f65aa3dbaf364cd46b20d38d9fb6cd66048cb90ce"
+    },
+    "raw/O5t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O5_MDT_Remesa_01_MVD.tif",
+      "bytes": 3855124,
+      "sha256": "28594472e9209d7cccebfbb422fcdb32195c6429450bb74b204588fb759ee3dc"
+    },
+    "raw/O5s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O5_MDS_Remesa_01_MVD.tif",
+      "bytes": 308954492,
+      "sha256": "888b3a4db304995cf59e2d5ec57962b5a676ddccc8ba44341bc6b5a68d96bba0"
+    },
+    "raw/O6.laz": {
+      "origen": "IM",
+      "fecha": "2024",
+      "tipo": "LiDAR",
+      "url": "https://imnube.montevideo.gub.uy/share/s/_hayLXfvSBSxTdLNglrjCg/content/LIDAR_MVD_2024_K-29-D-6-O-6.laz",
+      "bytes": 146707561,
+      "registros": 19748018,
+      "sha256": "af3c079bc1400d986a4f463228b597b45b5272dd71d91662de794f47dba7501e"
+    },
+    "raw/O6.jpg": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jpg",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O6_RGB_8_Remesa_01_MVD.jpg",
+      "bytes": 67565252,
+      "sha256": "a6a75cd770c730715f165bdeb236462ad05af6f58ee7a6e5f6d8bfc6f0e89e65"
+    },
+    "raw/O6.jgw": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "rgb_jgw",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/02_Ortoimagenes/01_Ciudad_MVD/03_RGB_8bits/K29D6O6_RGB_8_Remesa_01_MVD.jgw",
+      "bytes": 40,
+      "sha256": "127414d9053481bf83df79bc75430d4feb3f1dbe54b8eeda5905d6456b63c457"
+    },
+    "raw/O6t.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mdt_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/04_MDT_GeoTIFF_Resolucion_100cm/K29D6O6_MDT_Remesa_01_MVD.tif",
+      "bytes": 3855124,
+      "sha256": "ae2d985b17ab6343c01739917845467de804df4432431d6044b3a108992b62ea"
+    },
+    "raw/O6s.tif": {
+      "origen": "IDE",
+      "fecha": "2017-2018",
+      "tipo": "mds_geotiff",
+      "url": "https://visualizador.ide.uy/descargas/datos/CU_Remesa_01/01_MDT_MDS/01_Ciudad_MVD/02_MDS_GeoTIFF_Resolucion_10cm/K29D6O6_MDS_Remesa_01_MVD.tif",
+      "bytes": 308991316,
+      "sha256": "5b113202d59644fb6bab3123f3eb107783f027d153a6fd05fe4367b45c0eafb9"
+    }
+  }
+}

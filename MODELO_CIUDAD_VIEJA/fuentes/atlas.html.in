@@ -1,0 +1,72 @@
+<!doctype html><html lang="es-UY"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ciudad Vieja · Atlas de fuentes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f3eb;color:#133737;font:16px/1.5 system-ui,sans-serif}main{max-width:1220px;margin:auto;padding:30px}header,.row,nav,.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}header{border-bottom:1px solid #bbc9be;padding-bottom:12px}b,small,.tag{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}b,a{color:#066d62}.tag{background:#ffe5be;color:#854215;border-radius:5px;padding:5px 10px}h1{letter-spacing:-.05em;line-height:1.05;font-size:clamp(35px,5vw,58px);margin:25px 0 10px}p{margin:8px 0 18px}button,select{font:inherit;cursor:pointer;min-height:42px;border:1px solid #b5c9bf;border-radius:7px;padding:7px 12px;color:#133737;background:white}button[aria-pressed=true]{background:#113d3d;color:white;border-color:#113d3d}nav{justify-content:start;margin:18px 0 12px}#panel{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:16px}.map{position:relative;border-radius:12px;overflow:hidden;background:#1d3939;min-width:0;align-self:start}.pic{width:100%;aspect-ratio:1.25;position:relative;overflow:hidden}.pic img{position:absolute;max-width:none;filter:brightness(.79) saturate(.73);pointer-events:none}.pin{position:absolute;border:2px solid white;background:#097d70;color:white;font-size:12px;min-height:0;width:25px;height:25px;padding:0;transform:translate(-50%,-50%);border-radius:50%;box-shadow:0 1px 4px #0009;font-weight:800}.pin.active{background:#ffd05f;color:#112f30;width:34px;height:34px;z-index:4}.pin:hover,.pin:focus-visible{z-index:6;outline:3px solid #ffd05f}.toolbar{padding:10px;color:white;font-size:13px}.toolbar button{font-size:14px;min-height:35px}.toolbar span{padding:0 5px}aside{padding:18px 19px;background:white;border-radius:12px}select{max-width:100%;width:100%;margin:10px 0}h2{font-size:23px;line-height:1.1;letter-spacing:-.025em;margin:12px 0}.metric{font-size:23px;font-weight:750;letter-spacing:-.02em;font-variant-numeric:tabular-nums}aside .row{margin:8px 0;padding-bottom:8px;border-bottom:1px solid #e3e6da;font-size:14px}aside p,footer,details{color:#47615f;font-size:14px}aside a{font-weight:650}#nums{font-variant-numeric:tabular-nums}details{padding:18px 0;border-top:1px solid #becac3}summary{cursor:pointer;font-size:17px;color:#133737;font-weight:650}footer{padding:18px 0}.scale{position:absolute;bottom:12px;left:12px;z-index:5;background:#092f33d9;color:white;text-align:center;font:11px system-ui;padding:4px 0;border-bottom:3px solid white;pointer-events:none}.north{position:absolute;right:12px;top:12px;background:#123737cf;color:white;padding:4px 9px;border-radius:4px;font-size:12px}#source{margin:9px 0 15px;color:#536663;font-size:13px}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}td,th{padding:8px 10px;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}td button{min-height:30px;padding:3px 6px;border:none;background:none;text-decoration:underline}a{overflow-wrap:anywhere}
+@media(max-width:850px){main{padding:16px}#panel{grid-template-columns:1fr}.pic{aspect-ratio:1.25}header small{display:none}.pin{font-size:11px;width:22px;height:22px}nav button{font-size:14px;padding:6px 9px}.toolbar{gap:3px}.toolbar span{font-size:12px}aside{padding:14px}p{font-size:14px}h1{margin-top:19px}.toolbar button{padding:5px 7px}}
+</style>
+<main><header><b>Montevideo 2127　/　Etapa 01</b><small>Atlas de fuentes · 29 dic 2026</small><span class="tag">Prueba de unión pendiente</span></header>
+<h1>Ciudad Vieja</h1><p>Explorá las alturas de 18 edificios y los seis puntos de enlace con el Centro. Elegí un número o buscá el lugar en la lista.</p>
+<nav><button id="hitos">Edificios · 18</button><button id="ejes">Unión · 6</button><button id="costa">Escollera</button></nav>
+<section id="panel"><div class="map"><div class="pic" id="map"><img id="foto" alt="Ortofoto de Ciudad Vieja, norte arriba" src="data:image/jpeg;base64,@@JPEG@@"><div id="pins"></div><div class="north">↑ N</div><div class="scale" id="scale"></div></div><div class="toolbar"><span>IDE · 2017–2018</span><div><button id="todo">Vista general</button> <button id="menos" aria-label="Alejar">−</button> <button id="mas" aria-label="Acercar">+</button></div></div></div>
+<aside aria-live="polite"><b id="kicker"></b><select id="sel" aria-label="Elegir referencia"></select><div id="info"></div></aside></section>
+<div id="source">Las zonas blancas o negras sin imagen corresponden al límite del mosaico. La costa del puerto requiere actualización.</div>
+<details open><summary>Cómo leer los resultados</summary><p>Para cada edificio se comparó la parte alta detectada en el vuelo LiDAR de la Intendencia de 2024 y en el modelo de superficie de IDE de 2017–2018. Cada altura se calcula desde la mediana del suelo cercano de su propia campaña hasta el percentil 99,8 de la cubierta. Antenas, cúpulas y torres requieren revisión individual. Estas estimaciones no fijan la altura de la fachada.</p><p>En los ejes se compara el suelo LiDAR en un radio de 1,5 m con una celda del modelo de terreno de IDE. La prueba obligatoria deberá comparar las mallas terminadas en la misma escena, con una tolerancia vertical de 5 cm. Aún no se hizo.</p></details>
+<details><summary>Comparar los 18 edificios</summary><div class="scroll"><table><thead><tr><th>Edificio</th><th>IM (m)</th><th>IDE (m)</th><th>Diferencia (m)</th></tr></thead><tbody id="tab"></tbody></table></div></details>
+<footer>Ortoimagen y modelos de terreno y superficie de IDE Uruguay, licencia de Datos Abiertos de Uruguay. LiDAR, ejes e inventario patrimonial de la Intendencia de Montevideo. Faro según © colaboradores de OpenStreetMap, ODbL 1.0. Selección, recorte y cálculos propios.<br><a href="https://github.com/facszero/MVD2127_DESIGN_CITY/tree/main/MODELO_CIUDAD_VIEJA/fuentes">Metodología y datos</a> · <a href="https://www.openstreetmap.org/copyright">Créditos OSM</a> · <a href="https://catalogodatos.gub.uy/dataset/ide-ortofotos-urbano">IDE Uruguay</a></footer></main>
+<script>
+const d=@@JSON@@, $=id=>document.getElementById(id), fmt=(x,n=2)=>x.toFixed(n).replace('.',',').replace('-','−')
+let mode='hitos',idx=0,zoom=0,rows=[]
+const row=(k,v)=>'<div class="row"><span>'+k+'</span><span class="metric">'+v+'</span></div>'
+function draw(){
+ const w=$('map').clientWidth,h=$('map').clientHeight,base=Math.max(w/2300,h/1840), k=base*2**zoom
+ const r=rows[idx],x=v=>v[2]+573203.4459015274-570880,y=v=>v[3]+6138030-6137040.063471816
+ const cx=zoom?x(r):1150,cy=zoom?y(r):920
+ const l=Math.min(0,Math.max(w-2300*k,w/2-k*cx)),t=Math.min(0,Math.max(h-1840*k,h/2-k*cy))
+ Object.assign($('foto').style,{width:2300*k+'px',height:1840*k+'px',left:l+'px',top:t+'px'})
+ const overlay=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ overlay.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none'
+ $('pins').replaceChildren(overlay)
+ const placed=[]
+ const order=rows.map((v,i)=>i).sort((a,b)=>(a!==idx)-(b!==idx))
+ order.forEach(i=>{
+ const v=rows[i],a=l+k*x(v),b=t+k*y(v),r=i===idx?17:w<600?11:13
+ if(a<0||b<0||a>w||b>h)return
+ let X=a,Y=b
+ for(let j=0;j<850;j++){
+  const rad=j?4+Math.floor(j/36)*4:0,ang=j*Math.PI/18
+  X=a+rad*Math.cos(ang);Y=b+rad*Math.sin(ang)
+  if(X<r+1||Y<r+1||X>w-r-1||Y>h-r-1||X>w-68&&Y<58)continue
+  if(placed.every(([xx,yy,rr])=>Math.hypot(X-xx,Y-yy)>r+rr+3))break
+ }
+ placed.push([X,Y,r])
+ if(Math.hypot(X-a,Y-b)>r){
+  overlay.insertAdjacentHTML('beforeend','<line x1="'+a+'" y1="'+b+'" x2="'+X+'" y2="'+Y+'" stroke="white" stroke-width="1.5"/><circle cx="'+a+'" cy="'+b+'" r="2.5" fill="white"/>')
+ }
+ let button=document.createElement('button');button.className='pin'+(idx===i?' active':'');button.style.left=X+'px';button.style.top=Y+'px';button.textContent=i+1;button.title=v[1];button.setAttribute('aria-label',v[1]);button.onclick=()=>select(i,true);$('pins').append(button)
+ })
+ const metros=[500,250,100,50,25,10].find(m=>k*m<w*.22)||10
+ $('scale').style.left=mode==='costa'?'auto':'12px';$('scale').style.right=mode==='costa'?'12px':'auto';$('scale').style.width=metros*k+'px';$('scale').textContent=metros+' m'
+ $('menos').disabled=zoom===0;$('mas').disabled=zoom===3
+}
+function select(i,focus){
+ idx=i;$('sel').selectedIndex=i
+ if(focus)zoom=Math.max(zoom,mode==='ejes'?1:2)
+ const r=rows[i],m=mode==='hitos'
+ $('kicker').textContent=m?'Padrón '+r[0]:(mode==='ejes'?'Eje IM · GID '+r[0]:'Extremo oeste · referencia OSM')
+ let html='<h2>'+r[1]+'</h2>'
+ if(m)html+=row('LiDAR IM · 2024',fmt(r[4])+' m')+row('Superficie IDE',fmt(r[5])+' m')+row('Diferencia',fmt(r[6],3)+' m')+'<p>Altura superior estimada. Grado de protección del sector '+r[14]+'. Inventario de 2010.</p><a target="_blank" rel="noopener" href="'+r[18]+'">Consultar ficha municipal ↗</a>'
+ else if(mode==='ejes')html+=row('Suelo IM · 2024',fmt(r[5],3)+' m')+row('Terreno IDE',fmt(r[6],3)+' m')+row('Diferencia',fmt(r[7],1)+' cm')+'<p>Se usaron '+r[4]+' puntos LiDAR. El relieve del Centro cambia '+fmt(r[8])+' cm al pasar de PC a móvil. Ambas comparaciones son previas a la unión.</p>'
+ else html+='<p>El faro queda unos 513 m al oeste del límite inicial. Esta franja necesita otra fuente de imagen para completar la referencia de IDE.</p><p>La hoja LiDAR K29D5P9 incluye el sector. Hay que revisar el extremo de la escollera y las obras del puerto antes de fijar la línea de costa.</p>'
+ $('info').innerHTML=html+'<p id="nums">X '+fmt(r[2],1)+' m　 Z '+fmt(r[3],1)+' m</p>'
+ draw()
+}
+function show(m,i=0,focus=false){
+ mode=m;zoom=0;rows=m==='hitos'?d.hitos:m==='ejes'?d.ejes.map(([n,g,...v])=>[g,n,...v]):[[1922246631,'Faro de la Escollera Sarandí',-2213.43,752.77]]
+ for(let id of ['hitos','ejes','costa'])$(id).setAttribute('aria-pressed',id===m)
+ $('sel').replaceChildren(...rows.map((r,j)=>new Option((j+1)+' · '+r[1],j)));select(i,focus)
+}
+for(let id of ['hitos','ejes','costa'])$(id).onclick=()=>show(id,0,id==='ejes')
+$('sel').onchange=()=>select($('sel').selectedIndex,true)
+$('todo').onclick=()=>{zoom=0;draw()};$('mas').onclick=()=>{zoom=Math.min(zoom+1,3);draw()};$('menos').onclick=()=>{zoom=Math.max(zoom-1,0);draw()}
+d.hitos.forEach((r,i)=>{let tr=document.createElement('tr');tr.innerHTML='<td><button>'+r[1]+'</button></td><td>'+fmt(r[4])+'</td><td>'+fmt(r[5])+'</td><td>'+fmt(r[6],3)+'</td>';tr.querySelector('button').onclick=()=>{show('hitos',i,true);$('panel').scrollIntoView()};$('tab').append(tr)})
+show('hitos');window.addEventListener('resize',draw)
+</script></html>

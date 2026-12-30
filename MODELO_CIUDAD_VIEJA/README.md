@@ -1,5 +1,9 @@
 # Montevideo 2127 · Ciudad Vieja
 
+## [Etapa 1 · Fuentes, alturas y cobertura](fuentes/README.md)
+
+El relevamiento de fuentes está completo para revisión. Se contrastaron 18 hitos y seis puntos de enlace. La construcción de la base y la prueba obligatoria siguen pendientes.
+
 ## Etapa 0 · Preparación de la unión
 
 **Prueba obligatoria pendiente.** Todavía faltan el terreno y los volúmenes de Ciudad Vieja. Los resultados de esta página miden únicamente el modelo del Centro. La [referencia numérica](referencia.json) incluye el origen exacto, los identificadores municipales y la cobertura de cada punto.
@@ -47,4 +51,4 @@ Verificar duplicados, huecos y edificios protegidos en ambos niveles de detalle.
 
 Los dos LOD son alternativas de representación. El total de los archivos no describe la carga de un cuadro. Para Ciudad Vieja el presupuesto es de 550.000 triángulos en LOD0, con 600.000 visibles en PC y 250.000 en móvil y menos de 150 llamadas por cuadro en conjunto.
 
-La etapa siguiente es el relevamiento de fuentes, fechas, licencias y vacíos. Las referencias de partida proceden del [inventario del Centro](../MODELO_CENTRO/FUENTES.txt), con ejes IM y ortofoto urbana de IDE Uruguay 2017–2018.
+Las referencias de partida proceden del [inventario del Centro](../MODELO_CENTRO/FUENTES.txt), con ejes IM y ortofoto urbana de IDE Uruguay 2017–2018.
