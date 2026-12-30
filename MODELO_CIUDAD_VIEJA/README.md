@@ -1,12 +1,16 @@
 # Montevideo 2127 · Ciudad Vieja
 
+## [Etapa 2 · Base urbana 3D y control de la unión](etapa_2/README.md)
+
+[Explorar la maqueta](https://montevideo-2127-ciudad-vieja.facs-zero.chatgpt.site) · [Ver el borde con Centro](https://montevideo-2127-ciudad-vieja.facs-zero.chatgpt.site/#union). La base gris está en revisión. La aceptación en el motor sigue pendiente.
+
 ## [Etapa 1 · Fuentes, alturas y cobertura](fuentes/README.md)
 
-El relevamiento de fuentes está completo para revisión. Se contrastaron 18 hitos y seis puntos de enlace. La construcción de la base y la prueba obligatoria siguen pendientes.
+El relevamiento de fuentes está completo para revisión. Se contrastaron 18 hitos y seis puntos de enlace.
 
 ## Etapa 0 · Preparación de la unión
 
-**Prueba obligatoria pendiente.** Todavía faltan el terreno y los volúmenes de Ciudad Vieja. Los resultados de esta página miden únicamente el modelo del Centro. La [referencia numérica](referencia.json) incluye el origen exacto, los identificadores municipales y la cobertura de cada punto.
+**Referencia anterior a la construcción de Ciudad Vieja.** Los resultados que siguen miden únicamente el modelo del Centro. La [referencia numérica](referencia.json) incluye el origen exacto, los identificadores municipales y la cobertura de cada punto.
 
 Se usó la [versión congelada v1.0.0](https://github.com/facszero/MVD2127_DESIGN_CITY/tree/v1.0.0/MODELO_CENTRO) y se comprobó la [vista publicada](https://montevideo-2127-etapa-5.facs-zero.chatgpt.site/#casco). Los módulos de integración viven [fuera de ambos mapas](../INTEGRACION_MAPAS/README.md).
 
